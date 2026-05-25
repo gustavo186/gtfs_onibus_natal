@@ -18,6 +18,7 @@ O arquivo GTFS contem:
 | `routes.txt` | 250 |
 | `trips.txt` | 18.500 |
 | `stop_times.txt` | 1.642.171 |
+| `shapes.txt` | trajetos estimados por sequencia de paradas |
 | `agency.txt` | 1 |
 | `calendar.txt` | 1 |
 | `feed_info.txt` | 1 |
@@ -25,6 +26,7 @@ O arquivo GTFS contem:
 ## Observacoes importantes
 
 - Os horarios em `stop_times.txt` sao sinteticos, gerados em intervalos regulares entre 05:00 e 23:00. Eles nao devem ser tratados como horarios oficiais.
+- As geometrias em `shapes.txt` sao estimadas ligando as paradas em ordem de atendimento. Elas servem para visualizacao da rota, mas nao representam necessariamente o trajeto viario oficial.
 - As paradas foram geocodificadas por multiplas fontes. Para a UFRN, existem entradas manuais de paradas do campus usadas para completar linhas circulares e corrigir paradas sem coordenadas.
 - O feed nao substitui publicacao oficial de orgaos gestores de transporte.
 - Algumas paradas fora da area imediata de Natal foram mantidas por representarem rotas intermunicipais.
