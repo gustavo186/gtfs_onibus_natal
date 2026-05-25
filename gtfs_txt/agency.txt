@@ -1,0 +1,2 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang
+sttu_natal,STTU — Natal (raspado do Moovit),https://moovitapp.com,America/Fortaleza,pt

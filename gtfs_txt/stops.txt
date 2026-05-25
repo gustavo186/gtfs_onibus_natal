@@ -1,0 +1,1016 @@
+stop_id,stop_name,stop_lat,stop_lon
+S_0,Rua Sírius,-5.79581,-35.23602
+S_1,"Av. Das Américas, 1722",-5.92633,-35.2088
+S_2,"Av. Brasil, 401",-5.8235,-35.24529
+S_3,"Av. Eliza Branco Pereira Dos Santos, 71",-5.92386,-35.2015
+S_4,"Av. Maria Lacerda Montenegro, 2855",-5.87625,-35.21957
+S_5,"Av. Dão Silveira, 6001",-5.86459,-35.21635
+S_6,"Av. Dão Silveira, 7995",-5.86779,-35.21785
+S_7,"Alameda Das Acácias, 101",-5.85821,-35.21278
+S_8,"Av. Jerônimo Câmara, 1235",-5.8237,-35.21969
+S_9,"Av. Jerônimo Câmara, 2270",-5.81832,-35.23444
+S_10,"Av. Jerônimo Câmara, 1431",-5.82073,-35.22772
+S_11,"Av. Jerônimo Câmara, 1002",-5.82013,-35.22878
+S_12,"Rua Hidrógrafo Vital De Oliveira, 2310",-5.81679,-35.23551
+S_13,"Av. Capitão-Mor Gouveia, 1550",-5.82407,-35.22536
+S_14,"Av. Coronel Estevam, 2355",-5.80982,-35.22961
+S_15,"Av. Coronel Estevam, 2255",-5.81474,-35.23145
+S_16,"Av. Coronel Estevam, 2267",-5.80138,-35.22349
+S_17,"Av. Coronel Estevam, 2091",-5.79479,-35.21486
+S_18,"Av. Coronel Estevam, 1873",-5.79484,-35.21604
+S_19,"Rua Presidente Bandeira, 516",-5.79422,-35.21894
+S_20,"Rua Presidente Bandeira, 638",-5.79604,-35.21801
+S_21,"Rua Presidente Bandeira, 728",-5.79809,-35.21703
+S_22,"Rua Jaguarari, 1680",-5.82579,-35.22084
+S_23,"Av. Nevaldo Rocha, 3112",-5.8082,-35.21757
+S_24,"Av. Nevaldo Rocha, 3558",-5.80226,-35.23367
+S_25,"Av. Romualdo Galvão, 1960",-5.82107,-35.21148
+S_26,"Av. Romualdo Galvão, 1760",-5.82079,-35.21129
+S_27,"Av. Romualdo Galvão, 1984",-5.80909,-35.20703
+S_28,Edifício Jacumã,-5.83329,-35.21282
+S_29,"Av. Senador Salgado Filho, 3600",-5.83807,-35.21112
+S_30,Natal Shopping,-5.84144,-35.21049
+S_31,"Av. Romualdo Galvão, 474",-5.80448,-35.20532
+S_32,"Av. Romualdo Galvão, 1591",-5.81712,-35.20995
+S_33,"Av. Romualdo Galvão, 437",-5.80394,-35.20494
+S_34,"Av. Afonso Pena, 1213",-5.78867,-35.19741
+S_35,"Av. Afonso Pena, 805",-5.78596,-35.19653
+S_36,"Rua Coronel Joaquim Manoel, 625",-5.78242,-35.19671
+S_37,"Avenida Nilo Peçanha, 330",-5.78238,-35.19854
+S_38,"Rua Trairi, 405",-5.78444,-35.20175
+S_39,"Av. Deodoro Da Fonseca, 480",-5.78156,-35.20198
+S_40,"Av. Deodoro Da Fonseca, 630",-5.79127,-35.20903
+S_41,"Av. Deodoro Da Fonseca, 1000",-5.7906,-35.20584
+S_42,"Rua Fonseca E Silva, 365",-5.7936,-35.21537
+S_43,"Rua Amaro Barreto, 1248",-5.79302,-35.2141
+S_44,"Av. Dão Silveira, 3740",-5.87085,-35.21927
+S_45,"Av. Gastão Mariz De Faria, 927",-5.89177,-35.19279
+S_46,"Av. Gastão Mariz De Faria, 855",-5.88718,-35.19047
+S_47,"Av. Ayrton Senna, 1995",-5.85283,-35.20604
+S_48,"Av. Engenheiro Roberto Freire, 2930",-5.86496,-35.1869
+S_49,"Av. Engenheiro Roberto Freire, 1452",-5.851,-35.20481
+S_50,"Av. Engenheiro Roberto Freire, 1962",-5.85999,-35.19427
+S_51,"Av. Engenheiro Roberto Freire, 2200",-5.86036,-35.19306
+S_52,"Av. Deputado Antônio Florêncio De Queiroz, 2242",-5.88515,-35.1811
+S_53,"Av. Deputado Antônio Florêncio De Queiroz, 2340",-5.88715,-35.18078
+S_54,"Rua Alfredo Dias De Figueiredo, 1000",-5.88551,-35.19012
+S_55,"Rua Alfredo Dias De Figueiredo, 1200",-5.8886,-35.18637
+S_56,Av. Duque De Caxias,-5.77636,-35.20444
+S_57,Praça Augusto Severo,-5.77992,-35.2054
+S_58,"R. Ulisses Caldas, 68",-5.78567,-35.20508
+S_59,"Rua Mossoró, 425",-5.78756,-35.20036
+S_60,"Av. Prudente De Morais, 137",-5.83742,-35.21958
+S_61,"Rua Coronel Joaquim Manoel, 800",-5.78299,-35.19643
+S_62,"Av. Hermes Da Fonseca, 576",-5.78964,-35.19664
+S_63,"Av. Hermes Da Fonseca, 662",-5.78979,-35.19692
+S_64,"Av. Hermes Da Fonseca, 890",-5.79889,-35.19997
+S_65,"Av. Hermes Da Fonseca, 1080",-5.79062,-35.197
+S_66,"Av. Hermes Da Fonseca, 1240",-5.79789,-35.19972
+S_67,"Av. Hermes Da Fonseca, 1582",-5.79186,-35.19746
+S_68,"Av. Senador Salgado Filho, 1692",-5.85628,-35.21247
+S_69,"Av. Das Alagoas, 416",-5.86602,-35.20567
+S_70,"Av. Das Alagoas, 126",-5.86807,-35.20166
+S_71,"Av. Das Alagoas, 40",-5.86743,-35.20219
+S_72,"R. Caparaó, 4979",-5.87114,-35.2032
+S_73,"R. Caparaó, 4905",-5.87139,-35.20245
+S_74,"R. Furnas, 4851",-5.86998,-35.20586
+S_75,"Av. São Miguel Dos Caribés, 4500",-5.86666,-35.20733
+S_76,"Av. São Miguel Dos Caribés, 4520",-5.87282,-35.20882
+S_77,"Av. São João Del Rey, 2929",-5.87493,-35.21109
+S_78,"Av. São João Del Rei, 2857",-5.74731,-35.26113
+S_79,"Av. Porto De Pedras, 4627",-5.86677,-35.21031
+S_80,"Av. Porto De Pedras, 4555",-5.87301,-35.21237
+S_81,"R. Juiz De Fora, 2874",-5.86928,-35.20945
+S_82,"Av. São Miguel Dos Caribés, 4315",-5.86889,-35.20773
+S_83,"R. Arapiraca, 25",-5.86367,-35.20716
+S_84,"Av. Ayrton Senna, 1251",-5.87699,-35.20203
+S_85,"Av. Ayrton Senna, 1047",-5.87057,-35.20358
+S_86,"Av. Dos Pinheirais, 300",-5.85841,-35.20909
+S_87,"Av. Senador Salgado Filho, 2525",-5.81432,-35.20572
+S_88,"Av. Senador Salgado Filho, 1775",-5.8248,-35.20945
+S_89,Unp Salgado Filho,-5.81421,-35.20629
+S_90,"Rua Apodi, 997",-5.79242,-35.19823
+S_91,"Av. Rio Branco, 663",-5.78214,-35.20504
+S_92,"Av. Duque De Caxias, 3",-5.7741,-35.20392
+S_93,"Rua Dos Coqueiros, 2",-5.75281,-35.26394
+S_94,"Av. Geraldo Melo, 21",-5.45599,-35.39783
+S_95,"Rua Da Conceição, 93",-5.78505,-35.20817
+S_96,"Av. Uruaçu, 350",-5.74705,-35.24387
+S_97,"Rua São José, 57",-5.85806,-35.25742
+S_98,"Rua São José, 35",-5.82372,-35.21676
+S_99,"Rua São José, 3",-5.80793,-35.21086
+S_100,"Rua Verdes Mares, 20",-5.74647,-35.2305
+S_101,"Rua Governador Dinarte Mariz, 117",-5.72755,-35.25853
+S_102,Complexo Rodoviário Severino Tomaz Da Silveira,-5.81925,-35.2348
+S_103,"Br-101, Km 108 Sul",-5.86019,-35.21416
+S_104,"Av. Juvenal Lamartine, 135",-5.79093,-35.20909
+S_105,"Av. Juvenal Lamartine, 71",-5.79592,-35.2044
+S_106,"Av. João De Paiva, 8",-6.07124,-35.33564
+S_107,"Av. Lindolfo Gomes Vidal, 152",-6.31022,-35.47804
+S_108,"Av. Juvenal Lamartine, 70",-5.79398,-35.20623
+S_109,"Av. Juvenal Lamartine, 140",-5.79405,-35.20649
+S_110,"Br-101, Km 114 Norte",-5.78195,-35.2475
+S_111,"Rua São José, 200",-5.73939,-35.25888
+S_112,"Rua São João, 370",-5.85505,-35.24854
+S_113,"Rua Da Concórdia, 326",-5.80219,-35.23054
+S_114,"Rua Getúlio Vargas, 201",-5.83806,-35.24313
+S_115,"Rua Princesa Isabel, 22",-5.7866,-35.20623
+S_116,"Av. Natal, 2",-5.72434,-35.23932
+S_117,"Av. Natal, 16",-5.72738,-35.23488
+S_118,"Av. Natal, 616",-5.81931,-35.21263
+S_119,Terminal Rodoviário De São José De Mipibu,-6.07191,-35.23641
+S_120,"Br-101, Km 137 Sul",-5.86014,-35.21396
+S_121,"Rua Joaquim Manoel, 654",-5.78467,-35.19507
+S_122,"Av. Câmara Cascudo, 52",-5.78065,-35.20576
+S_123,"Av. Antonio Alves Pessoa, 130",-6.19799,-35.36332
+S_124,"Rn-160, Km 104 Norte",-5.7224,-35.27737
+S_125,"Rua Senador Georgino Avelino, 929",-5.80369,-35.20652
+S_126,"Rua 13 De Maio, 333",-5.81137,-35.2291
+S_127,"Rua Presidente Getúlio Vargas, 128",-5.79838,-35.24123
+S_128,"Rua 15 De Novembro, 220",-5.77578,-35.20424
+S_129,"Rua 15 De Novembro, 227",-5.77572,-35.2047
+S_130,"Rua 13 De Maio, 40",-5.80809,-35.22464
+S_131,"Rua 13 De Maio, 316",-5.80654,-35.22442
+S_132,"Rua Engenheiro João Hélio Alves Rocha, 700",-5.84483,-35.2543
+S_133,"Rua Araguaina, 897",-5.85358,-35.27005
+S_134,Rua Rio Guarapes,-5.83518,-35.26661
+S_135,"Rua São Gregório, 2417",-5.84342,-35.25498
+S_136,"Rua Agrestina, 62",-5.85451,-35.26064
+S_137,"Rua Agrestina, 13",-5.85161,-35.26211
+S_138,"Rua Agrestina, 32",-5.86175,-35.25695
+S_139,"Rua Monte Rei, 901",-5.86137,-35.25798
+S_140,"Rua Monte Rei, 687",-5.85674,-35.24899
+S_141,"Rua Monte Rei, 511",-5.85839,-35.25224
+S_142,"Rua Monte Rei, 227",-5.85778,-35.25107
+S_143,"Rua Serra Da Jurema, 8069",-5.85564,-35.24601
+S_144,"Rua Serra Dos Carajás, 7958",-5.85838,-35.24147
+S_145,"Rua Serra Dos Carajás, 7980",-5.86193,-35.23742
+S_146,"Rua Serra Dos Carajás, 7981a",-5.85952,-35.24009
+S_147,"Rua Rio Gramame, 476",-5.8597,-35.23548
+S_148,"Rua Rio Gramame, 7710",-5.86144,-35.23688
+S_149,"Av. Prefeito Omar O’Grady, 8495",-5.85501,-35.22677
+S_150,"Av. Prudente De Morais, 6707",-5.84094,-35.22105
+S_151,"Av. Prudente De Morais, 6133",-5.81914,-35.21281
+S_152,"Av. Almirante Alexandrino De Alencar, 1366",-5.80748,-35.20316
+S_153,"Rua Alberto Silva, 1386",-5.80974,-35.20566
+S_154,"Av. Miguel Castro, 1914",-5.82027,-35.21723
+S_155,"Av. Prudente De Morais, 5854",-5.81784,-35.21218
+S_156,"Av. Prudente De Morais, 6282",-5.81103,-35.20994
+S_157,"Av. Dos Xavantes, 1573",-5.85401,-35.24068
+S_158,"Av. Dos Xavantes, 1437",-5.8528,-35.24266
+S_159,"Av. Dos Xavantes, 1155",-5.85638,-35.23672
+S_160,"Av. Dos Xavantes, 264",-5.86756,-35.2235
+S_161,"Av. Rio Tamanduateí, 290",-5.85931,-35.23898
+S_162,"Rua Serra Da Jurema, 7970",-5.85401,-35.2445
+S_163,"Rua Monte Rei, 230",-5.85977,-35.25483
+S_164,"Rua General Gustavo Cordeiro De Farias, 315",-5.77791,-35.20418
+S_165,"Av. Duque De Caxias, 225",-5.77761,-35.20471
+S_166,"Rua São Jacinto, 44",-5.85776,-35.25341
+S_167,"Rua Serra Acaraí, 7981",-5.86339,-35.23845
+S_168,"Rua Do Ferreiro, 8063",-5.86487,-35.23689
+S_169,"Rua Dos Pintassilgos, 1400",-5.86861,-35.23062
+S_170,"Rua Dos Pintassilgos, 1194",-5.8741,-35.22481
+S_171,"Rua Oiti, 215",-5.87187,-35.22325
+S_172,"Rua Cidade Do Sol, 2182",-5.87152,-35.22113
+S_173,"Avenida Dos Caiapós, 1599",-5.86135,-35.24321
+S_174,"Rua Serra Dos Carajás, 7985",-5.86187,-35.23741
+S_175,"Rua São Jacinto, 67",-5.85882,-35.25814
+S_176,"Av. João Câmara, 300",-5.77641,-35.20224
+S_177,"Av. João Câmara, 460",-5.82592,-35.24085
+S_178,"Av. Antônio Severiano Da Câmara, 1001",-5.52493,-35.81961
+S_179,"Av. Bacharel Tomaz Landim, 1500",-5.77332,-35.2601
+S_180,"Av. Bacharel Tomaz Landim, 2000",-5.77667,-35.25107
+S_181,"Av. Bacharel Tomaz Landim, 4105",-5.76631,-35.2787
+S_182,"Av. Bacharel Tomaz Landim, 4003",-5.77142,-35.26524
+S_183,"Rua Jandira, 815",-5.7955,-35.24271
+S_184,"Av. Industrial João Francisco Da Mota, 202",-5.81915,-35.26315
+S_185,"Av. Industrial João Francisco Da Mota, 3470",-5.81903,-35.25086
+S_186,"Av. Industrial João Francisco Da Mota, 3680",-5.82178,-35.25377
+S_187,"Av. Capitão-Mor Gouveia, 250",-5.82635,-35.21945
+S_188,"Av. Capitão-Mor Gouveia, 870",-5.8202,-35.23587
+S_189,"Av. Capitão-Mor Gouveia, 131",-5.8184,-35.24068
+S_190,"Av. Felizardo Firmino Moura, 124",-5.79423,-35.24171
+S_191,"Av. Bacharel Tomaz Landim, 4100",-5.77143,-35.26523
+S_192,Rn-120 Norte,-5.82972,-35.22085
+S_193,"Av. Enéas Cavalcante, 2015",-5.64643,-35.42529
+S_194,"Av. Luís Lopes Varela, 341",-5.64729,-35.41992
+S_195,"Rua Boa Vista, 276",-5.79448,-35.24335
+S_196,"Av. José Mário De Farias, 735",-5.20328,-35.49599
+S_197,"Rua Felipe Camarão, 88",-5.78593,-35.20518
+S_198,"Av. Joaquim De Góis, 95",-5.70506,-35.2954
+S_199,"Rua Araçá, 114",-5.79518,-35.2458
+S_200,"Av. Francisco Xavier Quintiliano, 50",-5.70747,-35.28021
+S_201,"Av. Manoel Freire, 88",-5.72114,-35.27787
+S_202,"Br-101, Km 79 Sul",-5.81008,-35.21277
+S_203,Assaí São Gonçalo,-5.7731,-35.26708
+S_204,"Av. Bacharel Tomaz Landim, 1018",-5.7769,-35.25144
+S_205,"Av. Felizardo Firmino Moura, 3901",-5.79724,-35.23867
+S_206,"Av. Felizardo Firmino Moura, 3501",-5.79409,-35.24194
+S_207,"Av. Nevaldo Rocha, 430",-5.81502,-35.19924
+S_208,"Rua Dos Pegas, 1993",-5.79863,-35.22696
+S_209,"Rua Presidente Leão Veloso, 508",-5.80058,-35.22421
+S_210,"Av. Deodoro Da Fonseca, 601",-5.79092,-35.20797
+S_211,"Rua Doutor Manoel Dantas, 484",-5.78169,-35.19927
+S_212,"Rua Olinto Meira, 1200",-5.79771,-35.2126
+S_213,"Av. Almirante Alexandrino De Alencar, 493",-5.80597,-35.207
+S_214,"Rua Dos Paiatis, 1510",-5.8029,-35.23042
+S_215,"Rua Doutor Manoel Miranda, 764",-5.80241,-35.2283
+S_216,"Rua Doutor Manoel Miranda, 1088",-5.80657,-35.2338
+S_217,"Rua Dos Paiatis, 1792",-5.79643,-35.22232
+S_218,"Av. Nevaldo Rocha, 785",-5.80198,-35.23487
+S_219,"Av. Bacharel Tomaz Landim, 720",-5.77748,-35.24959
+S_220,"Rua Felipe Camarão, 201",-5.77354,-35.25231
+S_221,"Rua Felipe Camarão, 75",-5.83728,-35.27725
+S_222,"Rua Monte Alegre, 12",-5.77922,-35.19617
+S_223,"Av. Dos Arrecifes, 56",-5.93858,-35.24819
+S_224,"Rua João Gomes, 4",-5.74186,-35.22245
+S_225,"Rua Presidente Castelo Branco, 120",-5.74181,-35.23768
+S_226,"Rua Presidente Castelo Branco, 500",-5.81133,-35.24299
+S_227,"Rua Presidente Castelo Branco, 501",-5.74511,-35.24167
+S_228,"Rua Do Cruzeiro, 5",-5.74838,-35.20635
+S_229,"Rua João Gomes, 1",-5.7941,-35.20982
+S_230,"Av. Fausto Mariano Das Neves, 48",-6.41682,-35.7035
+S_231,"Rua Sete De Setembro, 105",-5.83408,-35.21944
+S_232,"Av. Celso Lisboa, 1000",-6.42032,-35.64877
+S_233,"Rua Praia De Ponta Negra, 150",-5.87223,-35.1818
+S_234,"Av. Central, 3400",-5.83706,-35.24476
+S_235,"Av. Central, 3550",-5.83225,-35.24044
+S_236,"Rua Santa Luzia, 125",-5.76641,-35.26805
+S_237,"Rua Santa Luzia, 35",-5.72178,-35.26222
+S_238,"Av. Jessé Pinto Freire, 60",-5.83277,-35.21012
+S_239,"Av. Jundiaí, 600",-5.79049,-35.19889
+S_240,"Br-226, Km 39 Oeste",-5.80019,-35.23831
+S_241,"Rua Santa Luzia, 20",-5.74647,-35.23577
+S_242,"Br-226, Km 53 Oeste",-5.81086,-35.245
+S_243,"Br-226, Km 55 Oeste",-5.80582,-35.24095
+S_244,"Br-226, Km 61 Oeste",-5.80464,-35.23901
+S_245,"Rua Praia De Ponta Negra, 145",-5.87445,-35.18283
+S_246,"Av. Jundiaí, 1590",-5.78881,-35.20322
+S_247,"Av. Jundiaí, 2000",-5.79095,-35.19767
+S_248,"Rua Barro Vermelho, 1481",-5.79807,-35.20745
+S_249,"Rua Barro Vermelho, 1500",-5.79377,-35.20787
+S_250,"Av. Aprígio Rodrigues, 77",-6.03484,-35.69213
+S_251,"Rua São Luís, 510",-5.82548,-35.23261
+S_252,"Rua São Luís, 301",-5.82492,-35.23389
+S_253,"Rua Otávio Lamartine, 50",-5.78583,-35.19985
+S_254,"Av. Antônio Basílio, 789",-5.81072,-35.21886
+S_255,"Rua Principal, 15",-5.75854,-35.28767
+S_256,"Av. Ministro Paulo De Almeida Machado, 120",-5.2041,-35.44917
+S_257,"Av. 17 De Setembro, 18",-5.29034,-35.40168
+S_258,"Av. Engenheiro José Batista Do Rêgo Pereira, 19",-5.61778,-35.65693
+S_259,"Av. Manoel Rodrigues Da Silva, 758",-5.62006,-35.66168
+S_260,"Rua Maxaranguape, 1210",-5.793,-35.20117
+S_261,"Rua Maxaranguape, 909",-5.79279,-35.20197
+S_262,"Rua Maxaranguape, 501",-5.79308,-35.2012
+S_263,"Rua Maxaranguape, 910",-5.79394,-35.19879
+S_264,"Rua Da Praia, 6",-5.8833,-35.17002
+S_265,"Rua Projetada, 30",-5.80507,-35.24044
+S_266,"Rua São Luiz, 15",-5.81778,-35.24066
+S_267,"Av. Zumbi, 1001",-5.87346,-35.18197
+S_268,"Av. Zumbi, 601",-5.83882,-35.2196
+S_269,"Av. Zumbi, 600",-5.83849,-35.22037
+S_270,"Rua São Luiz, 36",-5.77624,-35.25099
+S_271,"Rua Projetada, 27",-5.79541,-35.23735
+S_272,"Br-101, Km 27 Sul",-5.84513,-35.20871
+S_273,"Br-101, Km 45 Sul",-5.81231,-35.2066
+S_274,"Rua Dos Antúrios, 117",-5.84413,-35.20545
+S_275,"Av. Das Fronteiras, 77",-5.74816,-35.26126
+S_276,"Av. Benedito Santana, 173",-5.77145,-35.2689
+S_277,"Rua Doutor Manoel Miranda, 1958",-5.80016,-35.22539
+S_278,"Rua Aristófanes Fernandes, 465",-5.80675,-35.23686
+S_279,"Av. Capitão-Mor Gouveia, 1800",-5.81629,-35.24651
+S_280,"Rua Doutor Manoel Miranda, 2291",-5.80367,-35.22995
+S_281,"Av. Senhor Do Bonfim, 2761",-5.75396,-35.25287
+S_282,"Av. Blumenau, 2990",-5.75103,-35.25846
+S_283,"Av. Florianópolis, 1200",-5.754,-35.25859
+S_284,"Av. Florianópolis, 860",-5.76046,-35.25101
+S_285,"Av. Florianópolis, 300",-5.75834,-35.25331
+S_286,"Rua Ilhéus, 70",-5.7563,-35.24674
+S_287,"Av. Maranguape, 480",-5.76142,-35.25495
+S_288,"Av. Maranguape, 760",-5.75674,-35.26309
+S_289,"Av. Maranguape, 980",-5.76136,-35.25492
+S_290,"Av. Maranguape, 1176",-5.73783,-35.28309
+S_291,"Av. Das Fronteiras, 913",-5.75224,-35.26273
+S_292,"Av. Paulistana, 2282",-5.7639,-35.25983
+S_293,"Av. Doutor João Medeiros Filho, 901",-5.74975,-35.23094
+S_294,"Av. Doutor João Medeiros Filho, 785",-5.77539,-35.25359
+S_295,"Av. Doutor João Medeiros Filho, 491",-5.75576,-35.24108
+S_296,"Rua Doutor Mario Negócio, 2092",-5.79868,-35.2374
+S_297,"Rua Doutor Mario Negócio, 2015",-5.79866,-35.23761
+S_298,"Rua Presidente Leão Veloso, 362",-5.79785,-35.22684
+S_299,"Rua Coronel José Bernardo, 925",-5.79204,-35.21115
+S_300,"R. Ulisses Caldas, 130",-5.78429,-35.20795
+S_301,"Av. Nilo Peçanha, 199",-5.78124,-35.19675
+S_302,"Av. Presidente Getúlio Vargas, 690",-5.78236,-35.19471
+S_303,"Av. Presidente Café Filho, 695",-5.78167,-35.1931
+S_304,Ponte Newton Navarro,-5.75592,-35.20263
+S_305,"Av. Doutor João Medeiros Filho, 5325",-5.74624,-35.20999
+S_306,"Av. Doutor João Medeiros Filho, 5101",-5.76002,-35.248
+S_307,"Av. Doutor João Medeiros Filho, 3555",-5.7539,-35.23864
+S_308,"Av. Doutor João Medeiros Filho, 2839",-5.75673,-35.24358
+S_309,Partage Norte Shopping,-5.75819,-35.24744
+S_310,"Av. Doutor João Medeiros Filho, 2245",-5.75969,-35.24814
+S_311,"Av. Doutor João Medeiros Filho, 1301",-5.74946,-35.20668
+S_312,"Rua Pastor Joaquim Batista De Macedo, 84",-5.7678,-35.26668
+S_313,"Av. Das Fronteiras, 146",-5.75947,-35.2645
+S_314,"Av. Das Fronteiras, 696",-5.73535,-35.25147
+S_315,"Av. Rio Doce, 1133",-5.73773,-35.2504
+S_316,"Av. Rio Doce, 1061",-5.73854,-35.25133
+S_317,"Av. Tocantínea, 190",-5.73453,-35.25143
+S_318,"Avenida Tocantínea, 346",-5.72447,-35.24757
+S_319,"Avenida Tocantínea, 1106",-5.72078,-35.24653
+S_320,"Av. Tocantínea, 1392",-5.73368,-35.25092
+S_321,"Av. Moema Tinoco Da Cunha Lima, 3782",-5.7193,-35.24772
+S_322,"Av. Moema Tinoco Da Cunha Lima, 3581",-5.73825,-35.22621
+S_323,"Av. Moema Tinoco Da Cunha Lima, 3219",-5.72949,-35.23322
+S_324,"Av. Moema Tinoco Da Cunha Lima, 2761",-5.73194,-35.23168
+S_325,"Rua Conselheiro Tristão, 800",-5.73821,-35.22377
+S_326,"Rua Conselheiro Tristão, 590",-5.73835,-35.22375
+S_327,"Rua Professor José Melquíades, 30",-5.76691,-35.20148
+S_328,"Rua São João De Deus, 12",-5.77065,-35.20304
+S_329,"Rua Maristela Alves, 550",-5.8255,-35.25837
+S_330,"Rua Rainha Do Mar, 200a",-5.83747,-35.256
+S_331,"Rua Rainha Do Mar, 83",-5.82303,-35.26168
+S_332,"Rua Itamar Maciel, 183",-5.825,-35.26505
+S_333,"Rua Indomar, 576",-5.84954,-35.24744
+S_334,"Rua Indomar, 92a",-5.84507,-35.24963
+S_335,"Rua Indomar, 51",-5.82847,-35.25695
+S_336,"Rua Professor Antônio Trigueiro, 490",-5.83117,-35.25393
+S_337,"Rua Professor Antônio Trigueiro, 528",-5.8263,-35.25577
+S_338,"Av. Nossa Senhora Do Rosário, 55",-5.83116,-35.24635
+S_339,"Av. Nossa Senhora Do Rosário, 556",-5.82682,-35.25101
+S_340,"Rua Monte Calvo, 28",-5.83447,-35.24237
+S_341,"Rua Monte Calvo, 362",-5.83331,-35.24365
+S_342,"Av. Solange Nunes Do Nascimento, 259",-5.83775,-35.24555
+S_343,"Av. Rio Grande Do Norte, 127",-5.82916,-35.23896
+S_344,"Av. Rio Grande Do Norte, 95",-5.82955,-35.23911
+S_345,"Rua Areias, 25",-5.82321,-35.23631
+S_346,"Rua Cajazeiras, 41",-5.82039,-35.23681
+S_347,"Av. Nevaldo Rocha, 2540",-5.81448,-35.20034
+S_348,"Rua Vereador Manoel Sátiro, 350",-5.88021,-35.17479
+S_349,"Rua Vereador Manoel Coringa De Lemos, 200",-5.88541,-35.16906
+S_350,"Av. Engenheiro Roberto Freire, 2635",-5.8543,-35.20081
+S_351,"Av. Antônio Basílio, 3963",-5.81085,-35.21816
+S_352,"Av. Xavier Da Silveira, 1725",-5.82527,-35.20349
+S_353,"Av. Nevaldo Rocha, 2605",-5.80852,-35.21671
+S_354,"Rua Baraúna, 1032",-5.8055,-35.22379
+S_355,"Av. Rio Grande Do Sul, 20",-5.8238,-35.24045
+S_356,"Av. Rio Grande Do Sul, 152",-5.82556,-35.24145
+S_357,"Av. Ceará, 68",-5.82673,-35.24002
+S_358,"Av. Solange Nunes Do Nascimento, 262",-5.83575,-35.24342
+S_359,"Rua Monte Calvo, 361",-5.83556,-35.24118
+S_360,"Rua Santa Cristina, 993",-5.82679,-35.25046
+S_361,"Rua Santa Cristina, 685",-5.83077,-35.24614
+S_362,"Rua Professor Coutinho, 796",-5.82773,-35.25515
+S_363,"Rua Indomar, 54",-5.82846,-35.25691
+S_364,"Rua Itamar Maciel, 120",-5.82274,-35.262
+S_365,"Rua Itamar Maciel, 550",-5.82529,-35.26552
+S_366,"Rua Mirassol, 45",-5.85279,-35.25019
+S_367,"Rua Mirassol, 92",-5.82017,-35.26516
+S_368,"Rua Padre João Manoel, 5",-5.78302,-35.20777
+S_369,"Rua Padre Pinto, 810",-5.78976,-35.20964
+S_370,"Av. Praia De Tibau, 2090",-5.87131,-35.18257
+S_371,"Rua Praia De Areia Branca, 8905",-5.87025,-35.18482
+S_372,"Av. Praia De Genipabu, 2200",-5.8698,-35.18748
+S_373,"Rua Praia Jardim De Alá, 8884",-5.87243,-35.18659
+S_374,"Rua Praia De Itamaracá, 20",-5.87483,-35.18473
+S_375,"Av. Praia De Búzios, 9034",-5.87746,-35.18139
+S_376,"Rua Presidente Bandeira, 2265",-5.80761,-35.21253
+S_377,"Rua Fabrício Pedroza, 52",-5.84171,-35.28247
+S_378,"Avenida Governador Silvio Pedroza, 248",-5.78927,-35.18871
+S_379,"Av. Senador Dinarte De Medeiros Mariz, 400",-5.84519,-35.18258
+S_380,"Av. Senador Dinarte De Medeiros Mariz, 50",-5.79634,-35.18353
+S_381,"Av. Senador Dinarte De Medeiros Mariz, 5600",-5.81319,-35.1821
+S_382,"Av. Praia De Tibau, 2130",-5.87035,-35.18178
+S_383,"Av. Praia De Tibau, 2180",-5.87025,-35.18153
+S_384,"Rua Praia De Cotovelo, 2213",-5.87602,-35.18489
+S_385,"Rua Praia De Jacumã, 8901",-5.87366,-35.18372
+S_386,"Av. Senador Dinarte Medeiros Mariz, 8852",-5.83837,-35.1819
+S_387,"Rua Pinto Martins, 317",-5.78688,-35.19007
+S_388,"Av. Doutor João Medeiros Filho, 904",-5.75609,-35.24166
+S_389,"Rua Ilhéus, 2853",-5.76129,-35.25384
+S_390,"Rua Goianinha, 21",-5.82172,-35.2237
+S_391,"Rua Parnamirim, 21",-5.75658,-35.24616
+S_392,"Rua São Paulo Do Potengi, 4",-5.74407,-35.25425
+S_393,"Rua Macaíba, 25",-5.82523,-35.23831
+S_394,"Rua Dos Paiatis, 1749",-5.79942,-35.22611
+S_395,"Rua Extremoz, 30",-5.73768,-35.24602
+S_396,"Rua São Miguel, 245",-5.82479,-35.23815
+S_397,"Av. João Xxiii, 750",-5.79159,-35.19172
+S_398,"Av. João Xxiii, 890",-5.79517,-35.18932
+S_399,"Av. Brigadeiro Everaldo Breves, 519",-5.92217,-35.26296
+S_400,"Marginal Br 101, 610",-5.82607,-35.21626
+S_401,"Rodovia Governador Mário Covas, 3257",-5.88481,-35.22729
+S_402,"Av. Almirante Alexandrino De Alencar, 691",-5.79961,-35.21257
+S_403,"Rua Joaquim Fagundes, 665",-5.80007,-35.20418
+S_404,"Av. Romualdo Galvão, 784",-5.82393,-35.21256
+S_405,"Av. João Xxiii, 1029",-5.79189,-35.1893
+S_406,"Av. João Xxiii, 965",-5.79502,-35.18845
+S_407,Av. Baía Dos Golfinhos,-6.23761,-35.04118
+S_408,"Rua Das Gameleiras, 140",-5.72866,-35.26364
+S_409,"Rua Da Mata, 40",-5.78463,-35.20998
+S_410,"Rua Da Mata, 39",-5.82273,-35.20767
+S_411,Rua Do Cajueiro,-5.74629,-35.2371
+S_412,"Rua São Francisco, 521",-5.7436,-35.23865
+S_413,"Rua São Francisco, 293",-5.83167,-35.24308
+S_414,"Rua Padre Cícero, 217",-5.83752,-35.24194
+S_415,"Av. Rio Branco, 759",-5.77871,-35.20391
+S_416,"Rua Juvino Barreto, 282",-5.78193,-35.20485
+S_417,"Av. Prudente De Morais, 300",-5.78785,-35.20138
+S_418,"Rua Doutor Mario Negócio, 1453",-5.79919,-35.23809
+S_419,"Rua Doutor Mario Negócio, 1988",-5.79553,-35.21958
+S_420,"Rua Padre Cícero, 123",-5.83559,-35.24369
+S_421,"Rua São Francisco, 300",-5.81102,-35.22868
+S_422,"Rua São Francisco, 410",-5.77345,-35.20183
+S_423,"Rua São Francisco, 520",-5.81034,-35.23014
+S_424,"Av. Três Poderes, 185",-5.7521,-35.23728
+S_425,"Av. José Antônio Bezerra, 27",-6.26446,-36.51661
+S_426,"Travessa São Miguel, 5",-5.85468,-35.26812
+S_427,Terminal Nova Parnamirim,-5.89071,-35.19256
+S_428,"Av. Ayrton Senna, 2020",-5.86472,-35.20475
+S_429,"Av. Ayrton Senna, 2035",-5.86208,-35.20535
+S_430,"R. Doutor José Xavier Da Cunha, 2019",-5.85085,-35.2088
+S_431,"R. Missionário Gunnar Vingren, 1897",-5.85603,-35.20427
+S_432,"R. Missionário Gunnar Vingren, 1825",-5.85229,-35.20371
+S_433,"Av. Ayrton Senna, 254",-5.86157,-35.20537
+S_434,"Av. Ayrton Senna, 1800",-5.86777,-35.20408
+S_435,"Av. Ayrton Senna, 3020",-5.86982,-35.20371
+S_436,"Av. Ayrton Senna, 2327",-5.86282,-35.20518
+S_437,"Av. Américo De Oliveira, 20",-6.0904,-35.20849
+S_438,"Av. Isabel Gondim, 300",-5.83592,-35.21665
+S_439,Conjunto,-5.86224,-35.23619
+S_440,Av. Clóvis Ferreira,-6.08203,-35.20207
+S_441,"Av. Coronel Martiniano, 882",-5.87348,-35.23127
+S_442,"Av. Doutor Carlindo De Souza Dantas, 133",-6.45699,-37.09514
+S_443,"Av. Dulce Costa, 445",-6.44481,-37.08207
+S_444,"Av. Josino Carneiro, 135",-6.44512,-37.08135
+S_445,Rn-288 Oeste,-5.84836,-35.25934
+S_446,"Rua Doutor Renato Dantas, 865",-5.78774,-35.19415
+S_447,"Rua Voluntários Da Pátria, 604",-5.78733,-35.2087
+S_448,Rua Francisco Assis Medeiros,-5.84345,-35.20559
+S_449,"Rua José Milton, 22",-5.82191,-35.21776
+S_450,"Rua José Hermínio, 460",-5.88759,-35.16557
+S_451,"Av. Antônio Vieira, 762",-5.74311,-35.26533
+S_452,"Rua Olegário Vale, 449",-5.7481,-35.28144
+S_453,"Rua Augusto Monteiro, 471",-5.80415,-35.226
+S_454,"Rua José Francisco De Souza, 63",-5.85269,-35.2085
+S_455,"Rua Mira Mangue, 256",-5.82451,-35.26525
+S_456,"Rua Mira Mangue, 536",-5.845,-35.25644
+S_457,"Rua Paracati, 1065",-5.84689,-35.24763
+S_458,"Rua Paracati, 785",-5.8509,-35.25538
+S_459,"Rua Rainha Do Mar, 59",-5.77792,-35.24863
+S_460,"Rua Rainha Do Mar, 17",-5.84971,-35.24961
+S_461,Rua Tancredo Neves,-5.8542,-35.27738
+S_462,"Rua Rainha Do Mar, 28",-5.84609,-35.25143
+S_463,"Rua Mira Mangue, 215",-5.82447,-35.26518
+S_464,"Rua Francisco Simplício, 200",-5.89052,-35.17211
+S_465,"Rua Alto Da Boa Vista, 585",-5.88897,-35.17013
+S_466,"Rua Alto Da Boa Vista, 449",-5.73862,-35.24816
+S_467,"Av. Odilon Gomes De Lima, 1903",-5.84811,-35.20088
+S_468,"Av. Governador José Varela, 2767",-5.85021,-35.20354
+S_469,"Av. Passeio Das Rosas, 511",-5.84477,-35.20811
+S_470,"Rua Ataulfo Alves, 1919",-5.83892,-35.21531
+S_471,"Rua Bento Gonçalves, 1955",-5.83772,-35.21863
+S_472,"Rua Souza Pinto, 1076",-5.80829,-35.20514
+S_473,"Rua Alto Da Boa Vista, 220",-5.74505,-35.23977
+S_474,"Rua Alto Da Boa Vista, 566",-5.74618,-35.23891
+S_475,"Av. Abel Cabral, 50",-5.8725,-35.21941
+S_476,"Rua Sílvio Pelico, 757",-5.79222,-35.22062
+S_477,Terminal Inverso - Restaurante Universitário,-5.83317,-35.20315
+S_478,Educação Física - Sentido V.D.,-5.83635,-35.20209
+S_479,Reitoria - Sentido V.D.,-5.83855,-35.20162
+S_480,Editora Universitária - Sentido V.D.,-5.83829,-35.20538
+S_481,Acesso Mirassol - Sentido V.D.,-5.84221,-35.20595
+S_482,"Av. Santos Dumont, 470",-5.84381,-35.20877
+S_483,Deart - Sentido R.U.,-5.83592,-35.21087
+S_484,Escola De Música / N.E.I - Sentido R.U.,-5.8379,-35.2063
+S_485,C.B. - Sentido R.U.,-5.84199,-35.20329
+S_486,C&T / Setor III & IV - Sentido R.U.,-5.84365,-35.19968
+S_487,Laboratórios Das Engenharias - Sentido R.U.,-5.84391,-35.19738
+S_488,Geologia - Sentido R.U.,-5.84172,-35.19517
+S_489,C.C.H.L.A. / Setor II - Sentido R.U.,-5.83966,-35.19561
+S_490,C.C.S.A. / Setor I & V - Sentido R.U.,-5.83741,-35.19718
+S_491,Fisioterapia / Piscinas - Sentido R.U.,-5.83444,-35.20067
+S_492,Acesso Potilândia - Sentido R.U.,-5.83418,-35.20069
+S_493,I.M.D. / Residência Universitária - Sentido R.U.,-5.83198,-35.20478
+S_494,Via Direta - Terminal Expresso Reitoria / C&T,-5.84191,-35.20955
+S_495,"Rua Monte Celeste, 462",-5.86062,-35.25308
+S_496,"Rua Mira Mangue, 1265",-5.85808,-35.24968
+S_497,"Av. Xavier Da Silveira, 1730",-5.81863,-35.20092
+S_498,"Av. Xavier Da Silveira, 978",-5.81788,-35.20096
+S_499,"Av. Xavier Da Silveira, 964",-5.81496,-35.19967
+S_500,"Av. Xavier Da Silveira, 1044",-5.81396,-35.19921
+S_501,"Rua Da Saudade, 1080",-5.82274,-35.20152
+S_502,"Rua Da Saudade, 1184",-5.75386,-35.26559
+S_503,"Rua Djalma Maranhão, 453",-5.82428,-35.19975
+S_504,"Rua Djalma Maranhão, 504",-5.82421,-35.19972
+S_505,"Rua Coronel Norton Chaves, 881",-5.82791,-35.20459
+S_506,"Rua Coronel Norton Chaves, 667",-5.82681,-35.20788
+S_507,"Rua Morais Navarro, 65",-5.82346,-35.21067
+S_508,"Rua Oiti, 266",-5.87083,-35.2226
+S_509,"Rua Mira Mangue, 1186",-5.8413,-35.2579
+S_510,"Av. Mar Do Norte, 352",-5.72882,-35.23551
+S_511,"Av. Mar Do Sul, 129",-5.88312,-35.18093
+S_512,"Rua Mar Do Sul, 173",-5.73077,-35.23458
+S_513,"Av. Mar Mediterrâneo, 192",-5.73461,-35.23516
+S_514,"Av. Mar Do Caribe, S/N",-5.73394,-35.23675
+S_515,"Avenida Comunidade Em Ação, 50",-5.73871,-35.23572
+S_516,"Av. Barragem Armando Ribeiro, 103",-5.73654,-35.23119
+S_517,"Rua Maestro Edson Garcia, 12",-5.7402,-35.2385
+S_518,"Rua Castelo Branco, 554",-5.74128,-35.23791
+S_519,"Rua Castelo Branco, 372",-5.74304,-35.23911
+S_520,"Av. Governador Antônio De Melo E Souza, 1782",-5.73935,-35.24818
+S_521,"Av. Governador Antônio De Melo E Souza, 1247",-5.75345,-35.23723
+S_522,"Rua Intendente Teodósio De Paiva, 586",-5.80579,-35.22629
+S_523,"Rua Intendente Teodósio De Paiva, 622",-5.80714,-35.22537
+S_524,"Av. Antônio Basílio, 1470",-5.80944,-35.22198
+S_525,"Av. Antônio Basílio, 1860",-5.8068,-35.22964
+S_526,"Av. Antônio Basílio, 2358",-5.80674,-35.22961
+S_527,"Av. Rui Barbosa, 1655",-5.81613,-35.20322
+S_528,"Av. Rui Barbosa, 715",-5.81121,-35.20144
+S_529,"Av. Rui Barbosa, 1419",-5.81381,-35.20231
+S_530,"Av. Rui Barbosa, 1273",-5.8201,-35.20443
+S_531,"Av. Nevaldo Rocha, 1001",-5.80301,-35.23207
+S_532,"Av. Doutor João Medeiros Filho, 2770",-5.75749,-35.24435
+S_533,"Rua Do Catetinho, 28",-5.75149,-35.23738
+S_534,"Rua São Expedito, 133",-5.74701,-35.23955
+S_535,"Rua Alto Da Boa Vista, 170",-5.74093,-35.24589
+S_536,"Rua Mar Do Caribe, 214",-5.73382,-35.23693
+S_537,"Av. Mar Do Sul, 270",-5.88058,-35.17902
+S_538,"Av. Pedro Álvares Cabral, 640",-5.75906,-35.27983
+S_539,"Av. Santarém, 927",-5.76166,-35.26964
+S_540,"Av. Santarém, 1515",-5.75313,-35.27286
+S_541,"Av. Boa Sorte, 2333",-5.74696,-35.27167
+S_542,"Av. Boa Sorte, 2091",-5.73757,-35.28212
+S_543,"Av. Boa Sorte, 638",-5.75421,-35.26402
+S_544,"Av. Senhor Do Bonfim, 2230",-5.75858,-35.24868
+S_545,"Av. Senhor Do Bonfim, 2114",-5.75227,-35.25418
+S_546,"Av. Maranguape, 3355",-5.74524,-35.2757
+S_547,"Av. Santarém, 1078",-5.74552,-35.2757
+S_548,"Av. Pedro Álvares Cabral, 701",-5.75896,-35.28004
+S_549,"Avenida Das Cirandas, 472",-5.73342,-35.2587
+S_550,"Av. Da Chegança, 2999",-5.73454,-35.26361
+S_551,"Rua Do Pastoril, 1063",-5.73261,-35.26185
+S_552,"Rua Do Fandango, 3145",-5.73026,-35.26277
+S_553,"Av. Dos Caboclinhos, 1055",-5.73086,-35.26552
+S_554,"Av. Dos Caboclinhos, 937",-5.73265,-35.26661
+S_555,"Av. Dos Caboclinhos, 1216",-5.7352,-35.26824
+S_556,"Av. Cidade Praia, 1455",-5.73086,-35.2741
+S_557,"Av. Cidade Praia, 1321",-5.74663,-35.25948
+S_558,"Av. Cidade Praia, 703",-5.73563,-35.27185
+S_559,"Av. Cidade Praia, 294",-5.74638,-35.26179
+S_560,"Av. Cidade Praia, 23",-5.72663,-35.27858
+S_561,"Rua Serra Negra, 1385",-5.74872,-35.25642
+S_562,"Rua Serra Negra, 1165",-5.74634,-35.25907
+S_563,"Rua Dos Canindés, 1501",-5.80286,-35.21831
+S_564,"Rua Presidente José Bento, 774",-5.80191,-35.21671
+S_565,"Rua Presidente José Bento, 842",-5.79782,-35.21973
+S_566,"Rua Ceará Mirim, 300",-5.79407,-35.20291
+S_567,"Rua Ceará Mirim, 324",-5.79453,-35.20172
+S_568,"Rua Doutor Manoel Dantas, 273",-5.78064,-35.1995
+S_569,"Rua Jequiriçá, 2771",-5.75061,-35.25402
+S_570,"Av. Cidade Praia, 226",-5.72891,-35.27603
+S_571,"Rua Artesão Farias, 34a",-5.73771,-35.26055
+S_572,"Rua São Geraldo, 325",-5.721,-35.26175
+S_573,"Rua Dos Lírios, 246",-5.74848,-35.22565
+S_574,"Rua Dos Lírios, 102",-5.75027,-35.22442
+S_575,"Rua Tapirai, 370",-5.73952,-35.25409
+S_576,"Av. Rio Doce, 2921",-5.74531,-35.25904
+S_577,"Rua Presidente Médici, 194",-5.76767,-35.26713
+S_578,"Rua Sampaio Correia, 390",-5.81772,-35.23928
+S_579,"Rua Bom Pastor, 53",-5.81528,-35.24298
+S_580,"Rua Bom Pastor, 1870",-5.80685,-35.23148
+S_581,"Rua Bom Pastor, 721",-5.8098,-35.2355
+S_582,"Rua Bom Pastor, 1199",-5.81301,-35.23984
+S_583,"Rua Vivaldo Pereira De Araújo, 233",-5.76685,-35.27079
+S_584,"Rua São Geraldo, 320",-5.83994,-35.24322
+S_585,"Rua Jardim Esperança, 447",-5.75815,-35.27719
+S_586,"Av. Dos Expedicionários, 605",-5.76206,-35.27953
+S_587,"Av. Dos Expedicionários, 73",-5.76227,-35.27943
+S_588,"Rua Dos Paianazes, 1545",-5.80226,-35.22634
+S_589,"Rua Presidente Sarmento, 804",-5.80847,-35.21468
+S_590,"Rua Francisco Ivo, 250",-5.75234,-35.20308
+S_591,"Av. Doutor João Medeiros Filho, 7501",-5.74548,-35.21136
+S_592,"Rua Santa Tereza, 9",-5.80794,-35.2343
+S_593,"Av. Doutor João Medeiros Filho, 5760",-5.74544,-35.22281
+S_594,"Av. Doutor João Medeiros Filho, 8310",-5.74898,-35.20721
+S_595,"Av. Doutor João Medeiros Filho, 8650",-5.75004,-35.20583
+S_596,"Av. Doutor João Medeiros Filho, 9090",-5.75221,-35.20418
+S_597,"Av. Interventor Mário Câmara, 2315",-5.82123,-35.22985
+S_598,"Av. Interventor Mário Câmara, 2301",-5.80771,-35.22418
+S_599,"Av. Interventor Mário Câmara, 2227",-5.81718,-35.22828
+S_600,"Av. Interventor Mário Câmara, 1825",-5.80557,-35.22167
+S_601,"Rua Potengi, 420",-5.78505,-35.19747
+S_602,"Rua Potengi, 384",-5.75776,-35.23641
+S_603,"Rua Presidente Sarmento, 536",-5.79557,-35.22379
+S_604,"Av. Interventor Mário Câmara, 1626",-5.83243,-35.23422
+S_605,"Av. Paraíba, 134",-5.82469,-35.23409
+S_606,"Av. Nossa Senhora Do Livramento, 860",-5.83156,-35.24654
+S_607,"Rua Pastor Josino Galvão, 220",-5.82481,-35.26151
+S_608,"Rua São Francisco, 245",-5.77299,-35.25352
+S_609,"Rua Belém Câmara, 75",-5.83001,-35.24235
+S_610,"Av. Norte, 145",-5.83223,-35.23987
+S_611,"Av. Rio Grande Do Sul, 169",-5.82662,-35.24207
+S_612,"Av. Paraíba, 10",-5.82373,-35.23668
+S_613,"Rua Adolfo Gordo, 1667",-5.82315,-35.23345
+S_614,"Av. Marechal Floriano Peixoto, 383",-5.66457,-37.80023
+S_615,"Rua Pedro Afonso, 120",-5.77684,-35.19627
+S_616,"Rua Rodrigues Dias, 328",-5.7786,-35.19526
+S_617,"Av. 25 De Dezembro, 882",-5.7812,-35.19365
+S_618,"Rua Rodrigues Dias, 332",-5.77618,-35.19577
+S_619,"Rua Miramar, 263",-5.77886,-35.20005
+S_620,"Rua Santa Célia, 172",-5.82799,-35.24298
+S_621,"Rua São Sebastião, 206",-5.73925,-35.28392
+S_622,"Rua Belém Câmara, 240",-5.83124,-35.24349
+S_623,"Rua Pastor Josino Galvão, 225",-5.82312,-35.25837
+S_624,"Rua Ferro Cardoso, 759",-5.83326,-35.26656
+S_625,"Rua Djalma Maranhão, 1866",-5.82595,-35.20053
+S_626,"Av. Odilon Gomes De Lima, 1724",-5.85015,-35.20334
+S_627,"Av. Odilon Gomes De Lima, 1784",-5.85086,-35.20404
+S_628,"Rua Dos Lavradores, 97",-5.76412,-35.27956
+S_629,"Av. Alcides Araújo, 800",-5.84583,-35.20477
+S_630,Rua Rio Tocantins,-5.74885,-35.25118
+S_631,"Rua Das Orquídeas, 8",-5.84372,-35.20566
+S_632,"Av. Cidade Das Flores, 701",-5.75218,-35.30687
+S_633,"Rua Das Açucenas, 14",-5.73319,-35.25628
+S_634,"Av. Cidade Das Rosas, 20",-5.74476,-35.3022
+S_635,"Av. Bugueiro Marcelo Correia De Oliveira, 51",-5.72937,-35.20424
+S_636,"Av. Ulisses Guimarães, 37",-5.74681,-35.20903
+S_637,"Rua Caxias, 9",-5.82076,-35.23929
+S_638,"Av. Maranhão, 16",-5.82773,-35.20126
+S_639,"Av. Maranhão, 52",-5.82676,-35.20091
+S_640,Alecrim II,-5.79439,-35.22339
+S_641,Padre João Maria,-5.80362,-35.22693
+S_642,Bom Pastor,-5.8095,-35.24621
+S_643,Cidade Da Esperança,-5.82506,-35.23502
+S_644,Prómorar,-5.83319,-35.24517
+S_645,Pitimbu,-5.86331,-35.23243
+S_646,Cidade Satélite,-5.85468,-35.24759
+S_647,Boa Esperança,-5.72971,-35.26766
+S_648,Cajupiranga,-5.79444,-35.24623
+S_649,Bonfim,-5.79235,-35.19019
+S_650,São José De Mipibu,-5.82122,-35.22474
+S_651,Nísia Floresta,-5.77693,-35.20503
+S_652,"Rua Cronista Ernani Lopes, 35",-5.72948,-35.23669
+S_653,"Rua Dos Imigrantes, 1455",-5.72865,-35.24214
+S_654,Nordestão Santa Catarina,-5.76074,-35.25233
+S_655,"Av. Governador Antônio De Melo E Souza, 1709",-5.74614,-35.24285
+S_656,"Av. Governador Antônio De Melo E Souza, 2163",-5.73693,-35.25006
+S_657,"Av. Monsenhor Paiva, 1036",-6.04425,-35.42831
+S_658,"Rua São Caetano, 48",-5.7206,-35.26192
+S_659,Assentamento São Leopoldo,-5.58124,-35.36913
+S_660,"Av. Bela Parnamirim, 1949",-5.90339,-35.26378
+S_661,"Rua Perimetral, 90",-5.81937,-35.24064
+S_662,"Rua Da Esperança, 23",-5.77209,-35.19696
+S_663,"Rua Da Esperança, 374",-5.77018,-35.19617
+S_664,"Av. Paulo Afonso, 300",-5.84978,-35.28323
+S_665,"Rua Cruzeiro Do Sul, 876",-5.81752,-35.24959
+S_666,"Rua Da Esperança, 43",-5.77029,-35.19666
+S_667,"Rua Da Esperança, 375",-5.771,-35.19687
+S_668,"Rua Dom Pedro I, 511",-5.74101,-35.25904
+S_669,"Av. Doutor Mário Negócio, 4200",-5.93357,-35.28729
+S_670,"Av. João Paulo Ii, 130",-5.75547,-35.27358
+S_671,"Av. João Paulo Ii, 21",-5.74946,-35.26361
+S_672,"Av. João Paulo Ii, 1860",-5.83444,-35.23829
+S_673,"Av. João Paulo Ii, 1410",-5.75366,-35.26958
+S_674,"Rua Trindade, 285",-5.73249,-35.24064
+S_675,"Rua São Vicente, 137",-5.76672,-35.26581
+S_676,Caern Pt-32,-5.8113,-35.19358
+S_677,"Av. Doutor Mario Negócio, 1008",-5.93271,-35.28476
+S_678,"Rua Dom Bosco, 184",-5.75029,-35.2269
+S_679,"Rua Porto Alegre, 233",-5.81987,-35.23941
+S_680,"Rua Ceará, 64",-5.85542,-35.2086
+S_681,"Av. Dos Ipês, 132",-5.85595,-35.20459
+S_682,"Av. Dos Ipês, 900",-5.85477,-35.20834
+S_683,Av. Batista Barros - Sentido Parnamirim,-5.93184,-35.2892
+S_684,"Rua Juscelino Kubitschek, 135",-5.84657,-35.24101
+S_685,"Rua Juscelino Kubitschek, 45",-5.84728,-35.23956
+S_686,"Rua Pará, 201",-5.85554,-35.21049
+S_687,"Av. Dos Ipês, 701",-5.85563,-35.20555
+S_688,"Rua 15 De Novembro, 44",-5.77586,-35.20376
+S_689,"Rua São Cristóvão, 394",-5.7569,-35.27503
+S_690,"Rua São Cristóvão, 648",-5.83803,-35.25538
+S_691,"Rua São Cristóvão, 904",-5.81604,-35.2023
+S_692,Av. Beija-Flor,-5.73316,-35.24458
+S_693,Rua José De Alencar,-5.79158,-35.20634
+S_694,Rua Euclides Da Cunha,-5.85101,-35.24129
+S_695,"Rua Monteiro Lobato, 115",-5.84234,-35.21896
+S_696,Av. Machado De Assis,-5.71975,-35.26588
+S_697,"Rua Gonçalves Dias, 286",-5.7826,-35.20822
+S_698,"Rua São Miguel, 321",-5.76698,-35.27012
+S_699,"Av. Heronides Xavier Da Silva, 301",-5.92752,-35.2751
+S_700,"Rua Maria Quitéria, 4",-5.84226,-35.21602
+S_701,"Rua Da Consolação, 1105",-5.74927,-35.26773
+S_702,"Av. Aeroporto Brigadeiro Eduardo Gomes, 965",-5.87894,-35.25318
+S_703,"Av. Maria Amélia Machado, 215",-5.88126,-35.25216
+S_704,"Rua Rio Nilo, 52",-5.73152,-35.24408
+S_705,"Rua Da Lagoa Seca, 10",-5.84151,-35.27476
+S_706,"Rua Lagoa Nova, 167",-5.8411,-35.27497
+S_707,"Rua Novo Guarapes, 393",-5.84984,-35.26931
+S_708,"Rua Dos Cometas, 1545",-5.85254,-35.26392
+S_709,"Rua Maristela Alves, 117",-5.82661,-35.26006
+S_710,"Rua Professor Antônio Trigueiro, 766",-5.82858,-35.25493
+S_711,"Rua Bom Jesus, 48",-5.79055,-35.193
+S_712,"Rua Padre Cícero, 785",-5.83232,-35.25089
+S_713,"Rua Padre Cícero, 761",-5.83315,-35.24836
+S_714,"Rua Todos Os Santos, 160",-5.83088,-35.24902
+S_715,"Rua Santa Verônica, 30",-5.82876,-35.24581
+S_716,"Rua Pai Celestial, 703",-5.8233,-35.25103
+S_717,"Rua Pai Celestial, 515",-5.82812,-35.24654
+S_718,"Rua Santa Clara, 434",-5.82216,-35.25024
+S_719,"Rua Santa Clara, 572",-5.82421,-35.24833
+S_720,"Rua Pelotas, 20",-5.82447,-35.24216
+S_721,"Av. Interventor Mario Câmara, 2462",-5.82278,-35.23035
+S_722,"Rua Francisco Varela, 316",-5.83448,-35.23002
+S_723,"Rua Dos Potiguares, 131",-5.83604,-35.23221
+S_724,"Rua Manoel De Castro, 445",-5.83322,-35.22958
+S_725,"Rua Manoel De Castro, 309",-5.83153,-35.23185
+S_726,"Rua São José, 708",-5.74562,-35.2405
+S_727,"Rua Santa Clara, 269",-5.82393,-35.2486
+S_728,"Rua Todos Os Santos, 155",-5.83094,-35.24863
+S_729,"Rua São Sebastião, 253",-5.74186,-35.24106
+S_730,"Rua Maristela Alves, 216",-5.8239,-35.2548
+S_731,"Rua Antônio Carolino, 614",-5.82991,-35.26704
+S_732,"Rua Manoel Domingos, 205",-5.81229,-35.22993
+S_733,"Av. Deputado Márcio Marinho, 7569",-5.98219,-35.12263
+S_734,"Av. Edgardo Medeiros, 2545",-5.94857,-35.16024
+S_735,"Av. Deputado Antônio Florêncio De Queiroz, 3001",-5.88486,-35.18124
+S_736,"Av. Joaquim Patrício, 600",-5.94632,-35.16541
+S_737,"Av. São Sebastião, 280",-5.77067,-35.20227
+S_738,"Rota Sul, 200",-5.85772,-35.19934
+S_739,"Rua João Matias, 51",-5.8862,-35.17401
+S_740,Rua Das Flores,-5.74334,-35.24354
+S_741,Av. São Francisco,-5.7381,-35.27453
+S_742,Rua Vale Verde,-5.74958,-35.23647
+S_743,Rn-063 Sul,-5.85271,-35.20222
+S_744,"Rua Dos Caicós, 1800",-5.80032,-35.21812
+S_745,Rua Presidente Café Filho,-5.77458,-35.19726
+S_746,Rua Da Lagoa,-5.73794,-35.25799
+S_747,"Rua 10, 4",-5.79668,-35.21911
+S_748,"Rua 10, 107",-5.79799,-35.22091
+S_749,"Rua 10, 117",-5.79803,-35.22087
+S_750,"Rua 10, 131",-5.79956,-35.22289
+S_751,"Av. Senador Salgado Filho, 3001",-5.86779,-35.2174
+S_752,"Rua São Sebastião, 440",-5.74066,-35.24177
+S_753,"Rua Santo Antônio, 297",-5.88907,-35.16498
+S_754,"Rua Santo Antônio, 360",-5.78659,-35.20902
+S_755,"Rua Santa Luzia, 1240",-5.76761,-35.26038
+S_756,"Rua Santo Antônio, 357",-5.80756,-35.22295
+S_757,"Av. Governador Rafael Fernandes, 131",-5.78989,-35.21285
+S_758,"Rua Fonseca E Silva, 1080",-5.79295,-35.21336
+S_759,"Av. Doutor Tarcísio, 1920",-6.09096,-35.11278
+S_760,"Av. Monsenhor Antônio Barros, 1798",-6.06977,-35.0993
+S_761,"Av. Monsenhor Antônio Barros, S/N",-6.06236,-35.10168
+S_762,"Av. Alceu Emiliano, 15",-6.06213,-35.10186
+S_763,"Rn-063, 180",-5.87927,-35.17827
+S_764,"Av. Coronel Paulo Salema, 740",-6.04548,-35.11257
+S_765,"Av. Dos Caiapós, 2512",-5.87076,-35.23331
+S_766,"Av. Dos Caiapós, 2612",-5.87655,-35.22407
+S_767,"Av. Dos Caiapós, 3020",-5.87489,-35.22614
+S_768,"Rua Rio Sanhoá, 7739",-5.85299,-35.24375
+S_769,"Rua Escritor Alceu Amoroso Lima, 307",-5.85071,-35.24313
+S_770,"Rua Pintor Pedro Américo, 109a",-5.84793,-35.24283
+S_771,"Rua Deputado Marcílio Furtado, 361",-5.84799,-35.24084
+S_772,"Rua Engenheiro Joaquim Cardoso, 446",-5.84785,-35.23886
+S_773,"Rua Rio Paranapanema, 7900",-5.85749,-35.24169
+S_774,"Av. Rio Tamanduateí, 20",-5.86124,-35.23664
+S_775,"Avenida Rio Tamanduateí, 123",-5.8663,-35.23145
+S_776,"Rua Da Gameleira, 2110",-5.74304,-35.21158
+S_777,Rua Londres 1422,-5.70082,-35.24076
+S_778,Rua Paris 1092,-5.69097,-35.24039
+S_779,Rua Câmara Cascudo 790,-5.77841,-35.20548
+S_780,Av. Atlântica,-5.68769,-35.237
+S_781,"Rua João Pessoa, 136",-5.78626,-35.20767
+S_782,"Rua João Pessoa, 135",-5.78609,-35.20803
+S_783,Terminal Direto - Escola De Saúde,-5.83316,-35.20289
+S_784,Nuplam - Sentido V.D.,-5.841,-35.20399
+S_785,Rua Alecrim,-5.86776,-35.19093
+S_786,"Rua São Jorge, 311",-5.74039,-35.24142
+S_787,"Rua São Jorge, 101",-5.75712,-35.27416
+S_788,"Rua São Jorge, 100",-5.82431,-35.23245
+S_789,"Rua São Rufino, 15",-5.73606,-35.24889
+S_790,"Rua Flor Do Paraíso, 336",-5.73479,-35.24862
+S_791,"Av. Guararapes, 127",-5.73236,-35.25385
+S_792,"Rua Eldorado, 53",-5.73071,-35.25337
+S_793,"Rua Atibaia, 103",-5.72808,-35.25144
+S_794,"Rua Penápolis, 2",-5.72562,-35.24944
+S_795,"Av. Pirassununga, 200",-5.72275,-35.25178
+S_796,"Rua Riversul, 173",-5.72476,-35.25131
+S_797,"Av. Piratininga, 362",-5.72703,-35.25021
+S_798,"Av. Guararapes, 327",-5.72775,-35.26007
+S_799,"Av. Amintas Barros, 1988",-5.82028,-35.20989
+S_800,"Av. Amintas Barros, 2194",-5.8128,-35.22989
+S_801,"Av. Amintas Barros, 2950",-5.82143,-35.20669
+S_802,"Av. Amintas Barros, 3130",-5.82563,-35.19549
+S_803,"Avenida Pirassununga, 126a",-5.72373,-35.24967
+S_804,"Rua Marquês De Abrantes, 501",-5.72489,-35.24598
+S_805,"Rua Doutor Arnaldo Vieira De Carvalho, 157",-5.72335,-35.24564
+S_806,"Rua Visconde De Ouro Preto, 89",-5.72188,-35.24515
+S_807,"Rua Doutor Antônio Machado De Alcântara, 193",-5.72382,-35.24361
+S_808,"Rua Padre Manoel Da Nóbrega, 171",-5.72712,-35.24455
+S_809,"Rua Visconde De Sabóia, 248",-5.7283,-35.24604
+S_810,"Rua Barão De Cocais, 209",-5.72955,-35.24735
+S_811,"Rua Doutor Álvaro Ozório De Almeida, 361",-5.73138,-35.24713
+S_812,"Rua General Solon, 185",-5.73369,-35.24807
+S_813,"Rua Doutor Carneiro Ribeiro, 332",-5.73447,-35.24802
+S_814,"Av. Itapetinga, 2074",-5.75151,-35.24366
+S_815,"Av. Itapetinga, 1514",-5.74265,-35.24892
+S_816,"Av. Itapetinga, 854",-5.75084,-35.24364
+S_817,"Av. Itapetinga, 264",-5.75562,-35.24107
+S_818,"Av. Apipucos, 300",-5.79539,-35.24568
+S_819,"Rua Tomé De Souza, 475",-5.7985,-35.23927
+S_820,"Rua São João De Deus, 13",-5.77145,-35.20256
+S_821,"Rua Coronel José Bernardo, 1031",-5.79214,-35.21135
+S_822,"Rua Luís Xv, 344",-5.83433,-35.26171
+S_823,"Rua Alto Da Bela Vista, 589",-5.7987,-35.24291
+S_824,"Rua São Bento, 2",-5.79611,-35.24296
+S_825,"Rua Coronel Norton Chaves, 1965",-5.82834,-35.20406
+S_826,"Rua Ilhéus, 67",-5.76606,-35.25647
+S_827,"Rua Paranduva, 2865",-5.75789,-35.24963
+S_828,"Rua Bela Vista, 581",-5.74379,-35.24236
+S_829,"Rua Bela Vista, 391",-5.73757,-35.26169
+S_830,"Av. Dos Caboclinhos, 815",-5.73782,-35.26987
+S_831,"Rua Três Lagoas, 13",-5.72263,-35.26434
+S_832,"Rua Apóstolo Simão, 96",-5.72211,-35.26188
+S_833,"Rua Bela Vista, 151",-5.74504,-35.24329
+S_834,"Rua Bela Vista, 400",-5.83791,-35.24335
+S_835,"Rua Paranduva, 2932",-5.75886,-35.25077
+S_836,"Av. Piloto Carlos Del Prete, 321",-5.7272,-35.26964
+S_837,"Rua Tijuana, 495",-5.72995,-35.27068
+S_838,"Rua Tijuana, 377",-5.73072,-35.26943
+S_839,"Rua Tijuana, 119",-5.73198,-35.2676
+S_840,"Rua Escritor Gilberto Amado, 118",-5.73303,-35.24729
+S_841,"Rua Doutor Guilherme De Almeida, 156",-5.72992,-35.24637
+S_842,"Rua Barão De Grajaú, 212",-5.72483,-35.24288
+S_843,"Rua Doutor Júlio De Mesquita, 137a",-5.72369,-35.24278
+S_844,"Av. Do Baião, 2885",-5.73294,-35.25567
+S_845,"Av. Das Cirandas, 1022",-5.7335,-35.25859
+S_846,"Rua Da Lapinha, 3200",-5.73543,-35.26554
+S_847,"Rua Dos Coroas, 149",-5.73665,-35.26567
+S_848,"Rua Da Araruna, 275",-5.73763,-35.26958
+S_849,"Av. Centenário Da Abolição, 830",-5.74174,-35.26599
+S_850,"Rua Dos Congos, 2930",-5.7342,-35.25656
+S_851,"Rua Do Sassafrás, 926a",-5.73378,-35.25561
+S_852,"Rua Alvorada Do Norte, 215",-5.76164,-35.28394
+S_853,"Rua Henrique Dias, 1330",-5.81531,-35.2407
+S_854,"Rua Henrique Dias, 1544",-5.7624,-35.27318
+S_855,"Rua Vivaldo Cavalcante, 886",-5.76376,-35.27684
+S_856,"Rua Noel Costa, 456",-5.75304,-35.27554
+S_857,"Rua Maria Do Carmo De Souza, 124",-5.75364,-35.281
+S_858,"Rua Maria Do Carmo De Souza, 78",-5.74234,-35.28438
+S_859,"Rua José Torres, 685",-5.75011,-35.27713
+S_860,"Rua Açude Santa Rita De Cassia, 24",-5.7427,-35.23522
+S_861,"Av. Moema Tinoco Da Cunha Lima, 550",-5.73673,-35.22728
+S_862,"Rua Cronista José Augusto Dos Santos, 111",-5.72775,-35.23557
+S_863,"Av. Pico Do Cabugi, 1189",-5.74948,-35.25199
+S_864,"Rua Pôrto De Ilhéus, 90",-5.74873,-35.25296
+S_865,"Rua Planalto Central, 1281",-5.74695,-35.2532
+S_866,"Rua Lagoa Araruama, 1367",-5.74438,-35.25393
+S_867,"Rua Baía De São José, 1415",-5.74292,-35.25451
+S_868,Terminal Jardim Progresso,-5.73259,-35.27774
+S_869,"Av. Industrial, 620",-5.74003,-35.28279
+S_870,"Av. Industrial, 26",-5.73872,-35.28141
+S_871,"Rua Nova Russas, 2762",-5.7581,-35.2557
+S_872,"Av. Florianópolis, 855",-5.75845,-35.25333
+S_873,"Rua Itabuna, 2825",-5.75436,-35.25073
+S_874,"Rua Padre Diogo Feijó, 3530",-5.84223,-35.21818
+S_875,"Alameda Das Mansões, 2080",-5.84464,-35.21516
+S_876,"Av. Das Brancas Dunas, 565",-5.84267,-35.2115
+S_877,"Rua Valdir Targino, 3565",-5.84198,-35.21565
+S_878,"Rua Ilha De Marajó, 1055",-5.74496,-35.2565
+S_879,"Av. Rio Doce, 3471",-5.73525,-35.25151
+S_880,"Rua Engenheiro Joaquim Cardoso, 681",-5.85098,-35.24059
+S_881,"Rua Doutor Raimundo Correia, 268",-5.85089,-35.2439
+S_882,"Rua Antônio Freire De Lemos, 365",-5.84467,-35.24537
+S_883,"Rua Antônio Freire De Lemos, 290",-5.84288,-35.24637
+S_884,"Rua Almino Afonso, 45",-5.77635,-35.20343
+S_885,"Rua Pereira Simões, 12",-5.77385,-35.20289
+S_886,"Rua Pereira Simões, 43",-5.7742,-35.20129
+S_887,"Rua Do Areal, 362",-5.77577,-35.19891
+S_888,"Rua Túlio Fernandes, 92",-5.77695,-35.19464
+S_889,"Rua Do Motor, 584",-5.78172,-35.19381
+S_890,"Rua Do Motor, 830",-5.78058,-35.19483
+S_891,"Rua Túlio Fernandes, 55",-5.7775,-35.19515
+S_892,"Rua Belo Horizonte, 295",-5.85459,-35.23478
+S_893,"Rua Ferreira Itajubá, 201",-5.77297,-35.20093
+S_894,"Rua Coronel José Bernardo, 1065",-5.79141,-35.20951
+S_895,"Rua Dos Canindés, 1476",-5.80218,-35.2175
+S_896,"Rua Primeiro De Maio, 918",-5.834,-35.2428
+S_897,"Rua Antônio Freire De Lemos, 176",-5.84512,-35.24522
+S_898,"Rua Santo Amaro, 574",-5.83536,-35.24029
+S_899,"Rua Dos Canindés, 1312",-5.79922,-35.21388
+S_900,"Rua Presidente Leão Veloso, 679",-5.8018,-35.22319
+S_901,"Rua Miramangue, 1307",-5.85546,-35.25109
+S_902,"Rua Mira Mangue, 196",-5.85369,-35.25195
+S_903,"Rua Miraí, 88",-5.82004,-35.26411
+S_904,"Rua Indomar, 630",-5.8464,-35.24909
+S_905,"Av. Perimetral Sul, 28",-5.83061,-35.23801
+S_906,"Rua Marechal Rondon, 3490",-5.84192,-35.21921
+S_907,"Rua Rainha Do Mar, 450",-5.81929,-35.26322
+S_908,"Rua Miraí, 89",-5.82061,-35.26497
+S_909,"Rua Miramangue, 62",-5.85607,-35.25076
+S_910,"Rua Miramangue, 310",-5.85612,-35.25077
+S_911,"Rua Da Concórdia, 8",-5.80306,-35.2299
+S_912,"Av. Presidente Café Filho, 480",-5.78341,-35.19152
+S_913,"Rua Doutor Osório Tenório, 48",-5.80721,-35.23399
+S_914,"Rua Miramangue, 21",-5.85601,-35.2508
+S_915,"Rua Da Tamarineira, 93",-5.82779,-35.25073
+S_916,"Rua Da Tamarineira, 889",-5.82136,-35.25501
+S_917,"Rua Doutor Francisco De Sá, 260",-5.84548,-35.24431
+S_918,"R. Inconfidentes, 4690",-5.87057,-35.20593
+S_919,"Travessa Getúlio Vargas, 20",-5.83573,-35.24201
+S_920,"Av. Porto De Pedras, 4640",-5.86996,-35.21141
+S_921,"Av. Das Alagoas, 1489",-5.86097,-35.21419
+S_922,"Rua Natal, 58",-5.82529,-35.23915
+S_923,"Rua Professor Eulício Farias De Lacerda, 15",-5.87991,-35.19862
+S_924,"Rua Desportista Jeremias Pinheiro Da Câmara Filho, 1504",-5.88162,-35.19764
+S_925,"Rua João Xxiii, 1755",-5.78843,-35.19291
+S_926,"Rua João Xxiii, 593",-5.78942,-35.19254
+S_927,"Rua Trairi, 797",-5.85448,-35.26775
+S_928,"Rua Dos Tororós, 141",-5.81693,-35.22073
+S_929,"Av. Nascimento De Castro, 1833",-5.81515,-35.21531
+S_930,"Rua Dos Potiguares, 9a",-5.83459,-35.2314
+S_931,"Rua Dos Potiguares, 2566",-5.811,-35.2223
+S_932,"Rua Dos Potiguares, 2619",-5.83328,-35.2306
+S_933,"Rua Dos Tororós, 1841",-5.81748,-35.22106
+S_934,"Av. Nascimento De Castro, 2455",-5.81888,-35.20525
+S_935,"Rua Mossoró, 590",-5.78697,-35.20208
+S_936,"Rua Tuiuti, 768",-5.78658,-35.19446
+S_937,"Rua Teófilo Brandão, 603",-5.78708,-35.19246
+S_938,"Rua Guanabara, 314",-5.79177,-35.18812
+S_939,"Rua Guanabara, 698",-5.79007,-35.18927
+S_940,"Rua Guanabara, 1030",-5.78826,-35.19046
+S_941,"Rua Novo Mundo, 280",-5.79537,-35.18733
+S_942,"Rua Camaragibe, 1250",-5.79351,-35.18748
+S_943,"Rua João Xxiii, 1253",-5.79879,-35.18531
+S_944,"Av. Coronel Estevam Moura, 380",-5.78892,-35.32893
+S_945,"Rua Do Coco-De-Roda, 3023",-5.73132,-35.25865
+S_946,"Rua Dos Ganzas, 3081",-5.73067,-35.26011
+S_947,"Rua Cristais De Gelo, 686",-5.75575,-35.22461
+S_948,"Rua Jaraguá, 191b",-5.7506,-35.22611
+S_949,"Rua Jorge Tavares Da Silva, 98",-5.74506,-35.22609
+S_950,Extremoz,-5.78516,-35.20383
+S_951,Estrela Do Mar,-5.82104,-35.25876
+S_952,Nordelândia,-5.72386,-35.26996
+S_953,Nova Natal,-5.73212,-35.2613
+S_954,Soledade,-5.75234,-35.25166
+S_955,Santa Catarina,-5.7559,-35.2551
+S_956,Igapó,-5.769,-35.26189
+S_957,Quintas,-5.79722,-35.23167
+S_958,Alecrim I,-5.79342,-35.22401
+S_959,"Rua Coronel Norton Chaves, 130",-5.82801,-35.20462
+S_960,"Rua Monsenhor Pegado, 294",-5.79844,-35.21189
+S_961,"Rua Miguel Rocha, 1940",-5.83915,-35.2128
+S_962,"Rua Vivaldo Cavalcante, 805",-5.76044,-35.27264
+S_963,"Rua Santa Luzia, 2066",-5.74594,-35.23615
+S_964,"Rua Santa Luzia, 1800b",-5.89196,-35.17035
+S_965,"Rua Campo Grande, 343",-5.73398,-35.2706
+S_966,"Rua Luís Felipe, 3211",-5.83714,-35.26345
+S_967,"Rua Professor Coutinho, 942",-5.82774,-35.25507
+S_968,"Rua São Bráulio, 230",-5.85505,-35.25813
+S_969,"Rua Bom Jesus, 1931",-5.7418,-35.2699
+S_970,"Rua Maranata, 2805",-5.85322,-35.25463
+S_971,"Rua Maranata, 3004",-5.72711,-35.25915
+S_972,"Rua Maranata, 1894",-5.84139,-35.25987
+S_973,"Rua Maranata, 2500",-5.84358,-35.25783
+S_974,"Rua Maranata, 2800",-5.84271,-35.25961
+S_975,"Rua São Benedito, 359",-5.75632,-35.28779
+S_976,"Av. Maurício Fernandes, 133",-5.78593,-35.33242
+S_977,"Rua Nossa Senhora De Fátima, 252",-5.79512,-35.21384
+S_978,Rua Padre João Maria,-5.80326,-35.22799
+S_979,Rua São Paulo,-5.85712,-35.20779
+S_980,"Rua Nossa Senhora De Fátima, 235",-5.72807,-35.28098
+S_981,Aeroporto Internacional Aluízio Alves,-5.77302,-35.36216
+S_982,"Rua Primavera, 25",-5.73256,-35.26935
+S_983,"Rua Santo Antônio, 60",-5.86621,-35.22015
+S_984,"Av. Das Tulipas, 617",-5.84451,-35.20512
+S_985,"Rua Das Orquídeas, 13",-5.73499,-35.24957
+S_986,Av. Jardim Botânico,-5.85895,-35.21076
+S_987,Av. Ewerton Corrêa Tinoco,-5.80006,-35.42026
+S_988,Av. Sebastião Pinheiro,-5.83518,-35.23258
+S_989,Av. Lauro Pinheiro Da Costa,-5.80348,-35.43999
+S_990,Av. Ana Roque Tinoco,-5.80008,-35.44655
+S_991,"Av. Artur Araújo, 4359",-5.83744,-35.29148
+S_992,"Av. Santa Isabel, 2207",-5.73202,-35.27529
+S_993,"Av. Joana Varela, 2695",-5.84295,-35.37914
+S_994,Av. Miguel Sabino De Araújo Filho,-5.83251,-35.38078
+S_995,"Rua Elis Regina, 781",-5.73502,-35.24011
+S_996,"Av. Presidente Getúlio Vargas, 1813",-5.78224,-35.19473
+S_997,"Rua Salvador, 37",-5.77503,-35.2526
+S_998,"Av. Sen. Salgado Filho, 1140",-5.82146,-35.20646
+S_999,"Av. Doutor Enock Garcia, 7",-5.87304,-35.34635
+S_1000,"Rua Roraima, 122",-5.85533,-35.20968
+S_1001,"Rua Goiás, 66",-5.85767,-35.20981
+S_1002,"Rua Tocantins, 170",-5.79217,-35.21299
+S_1003,"Av. Rio Madeira, 298",-5.74657,-35.25477
+S_1004,"Rua Padre João Maria, 398",-5.8334,-35.24732
+S_1005,"Rua Frei Henrique Coimbra, 107",-5.83765,-35.21551
+S_1006,"Av. Praia De Pitangui, 1140",-5.87967,-35.18337
+S_1007,"Rua Meira E Sá, 127",-5.79361,-35.20931
+S_1008,"Rua São João, 1495",-5.74081,-35.23903
+S_1009,"Rua Santa Catarina, 259",-5.85833,-35.20701
+S_1010,Rua Santa Beatriz,-5.85848,-35.25365
+S_1011,"Av. Pau-Brasil, 519",-5.75691,-35.23874
+S_1012,"Rua Central, 10",-5.79379,-35.20846
+S_1013,"Av. José Ferreira De Melo, 131",-6.31278,-35.04081
+S_1014,"Rua Jerônimo De Albuquerque, 240",-5.84209,-35.21451

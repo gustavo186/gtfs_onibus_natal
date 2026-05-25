@@ -7,6 +7,8 @@ Este repositório foi preparado com apoio do Claude Code. O feed foi reconstruid
 ## Arquivos
 
 - `gtfs_natal.zip`: pacote GTFS pronto para consumo.
+- `gtfs_txt/`: arquivos GTFS descompactados para inspeção no GitHub.
+- `gtfs_txt/routes.txt`: cadastro das rotas/linhas.
 
 O arquivo GTFS contem:
 

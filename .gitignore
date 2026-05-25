@@ -5,3 +5,6 @@ desktop.ini
 *.tmp
 *.bak
 *.log
+
+# Arquivo local gerado por engano em uma etapa anterior.
+/gtfs

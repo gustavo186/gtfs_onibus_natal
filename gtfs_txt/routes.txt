@@ -1,0 +1,251 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color,route_desc
+R_11747486,sttu_natal,OPCIONAL L1 - Caminho do Sol / Rodoviária via Av. Maria Lacerda,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_12141518,sttu_natal,OPCIONAL L2 - Caminho do Sol / Centro via Av. Maria Lacerda,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_122681749,sttu_natal,745.1 - Circular Cidade Verde / Ponta Negra via Av. Maria Lacerda (321/7461),,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_134922769,sttu_natal,L-51 - Rocas / Pirangi via Praça Cívica,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_13685382,sttu_natal,HCM - Circular Vila São José / Campo das Mangueiras,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_139518128,sttu_natal,321 - Circular Cidade Verde / Ponta Negra via Av. Maria Lacerda (745.1/7461),,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_141186373,sttu_natal,7461 - Circular Cidade Verde / Ponta Negra via Av. Maria Lacerda (321/745.1),,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14122175,sttu_natal,1.4.12 - Santo Antônio / Natal via Lagoa de Pedras / Monte Alegre,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14189762,sttu_natal,1.2.12 - Montanhas / Natal via Pedro Velho / Canguaretama,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14189763,sttu_natal,1.4.6 - Nova Cruz / Natal via Pedro Velho / Canguaretama,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14189764,sttu_natal,1.4.10 - Passagem / Natal via Brejinho / Monte Alegre,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14325160,sttu_natal,INTERBAIRROS NOVA CRUZ - Interbairros Nova Cruz,,3,4C9BE8,FFFFFF,municipal_natal
+R_144618420,sttu_natal,O-33A - Planalto / Ribeira via Av. Hermes da Fonseca,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_144618421,sttu_natal,O-33B - Encanto Verde / Midway Mall via Cidade Satélite,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526170,sttu_natal,1.1.3 - Caiçara do Norte / Natal,,3,4C9BE8,FFFFFF,municipal_natal
+R_14526171,sttu_natal,1.1.5 - Touros / Natal,,3,4C9BE8,FFFFFF,municipal_natal
+R_14526172,sttu_natal,1.1.7 - Extremoz / Natal via Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526193,sttu_natal,1.1.3.1 - São Miguel do Gostoso / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526290,sttu_natal,140-111 - Natal / Nova Cruz via Várzea / Espírito Santo,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526292,sttu_natal,150-112 - Natal / Monte das Gameleiras,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526293,sttu_natal,150-114 - Natal/Santo Antônio via Lagoa de Pedras,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526294,sttu_natal,150-115 - Natal / Nova Cruz via Tangará,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526295,sttu_natal,150-124 - Natal / Lagoa Salgada via Vera Cruz,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526296,sttu_natal,150-127 - Natal / São José do Campestre via Tangará / Elói de Souza,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526297,sttu_natal,150-128 - Natal/Nova Cruz via Brejinho,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526298,sttu_natal,150-222 - Natal / Senador Elói de Souza,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526300,sttu_natal,100-140 - Natal/São Paulo do Potengi,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526301,sttu_natal,100-141 - Natal/Ruy Barbosa,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526302,sttu_natal,100-142 - Natal/São Tomé,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526303,sttu_natal,150-118 - Natal/Sítio Novo,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526305,sttu_natal,115-024 - Natal/Touros via Ceará-Mirim,,3,4C9BE8,FFFFFF,municipal_natal
+R_14526306,sttu_natal,115-025 - Natal/Rio do Fogo via Catolé,,3,4C9BE8,FFFFFF,municipal_natal
+R_14526307,sttu_natal,115-026 - Natal/Poço Branco,,3,4C9BE8,FFFFFF,municipal_natal
+R_14526308,sttu_natal,115-027 - Natal/João Câmara,,3,4C9BE8,FFFFFF,municipal_natal
+R_14526309,sttu_natal,115-028 - Natal/Caiçara do Norte,,3,4C9BE8,FFFFFF,municipal_natal
+R_14526310,sttu_natal,115-035 - Natal/Touros via Pureza,,3,4C9BE8,FFFFFF,municipal_natal
+R_14526311,sttu_natal,115-044 - Natal/Zumbi,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526312,sttu_natal,115-044 - Ceará-Mirim/Zumbi,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526313,sttu_natal,115-045 - Natal/São Miguel do Gostoso via Ceará-Mirim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14526314,sttu_natal,115-048 - Natal/Pureza,,3,4C9BE8,FFFFFF,municipal_natal
+R_14526315,sttu_natal,115-827 - Natal/São Miguel do Gostoso via BR-101,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14683761,sttu_natal,115-029 - Natal/Macau (mapeada até Morada Nova),,3,4C9BE8,FFFFFF,municipal_natal
+R_14683762,sttu_natal,115-033 - Natal/Guamaré (mapeada até Morada Nova),,3,4C9BE8,FFFFFF,municipal_natal
+R_14683769,sttu_natal,115-029-1 - Natal/Galinhos (mapeada até Morada Nova),,3,4C9BE8,FFFFFF,municipal_natal
+R_14810709,sttu_natal,OPCIONAL 1.E1.37/48 - Ruy Pereira / Natal Shopping,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_14948280,sttu_natal,140-001 - Natal/Pedro Velho via Canguaretama,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_150255547,sttu_natal,N-61 - Soledade I / Petrópolis via Panatis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_152713858,sttu_natal,CORUJÃO A - Ribeira / Cidade Alta / Petrópolis / Zona Norte via Ponte Newton Navarro,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_152713882,sttu_natal,O-905 (CORUJÃO E) - Felipe Camarão / Ponta Negra via Av. Nevaldo Rocha,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_155041066,sttu_natal,L-46 - Rocas / Ponta Negra via Praça Cívica,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_155041067,sttu_natal,L-54 - Rocas / Ponta Negra via Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_155041068,sttu_natal,L-56 - Rocas / Ponta Negra via Via Costeira,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_159702823,sttu_natal,120A - Extremoz / Partage Norte Shopping via Pedro Vasconcelos,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_1619382,sttu_natal,OPCIONAL 1.E1.47 - Regomoleiro / Natal via Centro,,3,4C9BE8,FFFFFF,municipal_natal
+R_1619383,sttu_natal,OPCIONAL B1 - Parnamirim / Natal via Av. Romualdo Galvão,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_1619385,sttu_natal,VAN PIPA/SIBAÚMA - Van Pipa/Sibaúma,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_1619388,sttu_natal,OPCIONAL 1.E1.38 - Golandim / Natal via Centro,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_1619390,sttu_natal,OPCIONAL 1.E1.39 - Golandim / Natal Shopping via Rodoviária,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_1619393,sttu_natal,VAN PIPA/TIBAU DO SUL/GOIANINHA - Van Pipa/Tibau do Sul/Goianinha,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_17687226,sttu_natal,230 - Natal / Pipa via Goianinha / Tibau do Sul,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_17687227,sttu_natal,231 - Natal / Baía Formosa via Canguaretama,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_17687265,sttu_natal,134 - Ceará-Mirim / Natal via Petrópolis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_179385723,sttu_natal,"3008 - Eucaliptos / Ribeira - ida Alecrim, volta Praça",,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_179385743,sttu_natal,"105 - Eucaliptos / Ribeira - ida Praça, volta Alecrim",,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_17994920,sttu_natal,115-031 - Natal/Afonso Bezerra via João Câmara (mapeada até João Câmara),,3,4C9BE8,FFFFFF,municipal_natal
+R_17994922,sttu_natal,BOÁGUA/SÃO JOSÉ VIA ALTO MONTE HERMÍNIO - Boágua/São José via Alto Monte Hermínio,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_17994924,sttu_natal,115-040 - Natal/Alto do Rodrigues (mapeada até Morada Nova),,3,4C9BE8,FFFFFF,municipal_natal
+R_185269705,sttu_natal,CENTRO/SAMANAÚ/NOVA CAICÓ - Centro/Samanaú/Nova Caicó,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_185269706,sttu_natal,CENTRO/ALTO DA BOA VISTA/RECREIO - Centro/Alto da Boa Vista/Recreio,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_185269707,sttu_natal,CENTRO/NOVA DESCOBERTA/BAIRRO PARAÍBA - Centro/Nova Descoberta/Bairro Paraíba,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_185269708,sttu_natal,CENTRO/PAULO VI - Centro/Paulo VI,,3,4C9BE8,FFFFFF,municipal_natal
+R_185269709,sttu_natal,CENTRO/WALFREDO GURGEL - Centro/Walfredo Gurgel,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_192334739,sttu_natal,585 - Circular Encanto Verde / Village do Prata via Planalto,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_201676588,sttu_natal,403 - Ponta Negra / Alecrim via Av. Romualdo Galvão,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_201676596,sttu_natal,097 - Nova Parnamirim / Midway Mall via Av. Abel Cabral,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_203197172,sttu_natal,OPCIONAL 1.E1.59 - Extremoz / Natal via Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_208738451,sttu_natal,588A - Circular UFRN - Inverso,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_210986640,sttu_natal,588C - Circular UFRN - Expresso C&amp;T,,3,2CA02C,FFFFFF,municipal_parnamirim
+R_210986641,sttu_natal,588B - Circular UFRN - Expresso Reitoria,,3,2CA02C,FFFFFF,municipal_parnamirim
+R_221374013,sttu_natal,206A - Estrela do Mar / Estivas via Jardins de Extremoz,,3,4C9BE8,FFFFFF,municipal_natal
+R_221771471,sttu_natal,206 - Jardim Lola / Estrela do Mar,,3,4C9BE8,FFFFFF,municipal_natal
+R_2220346,sttu_natal,503 - Planalto / Nova Descoberta via Midway Mall,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2220347,sttu_natal,301 - Parque das Dunas / Shopping via UFRN,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2220348,sttu_natal,600 - Parque dos Coqueiros / Partage Norte Shopping,,3,4C9BE8,FFFFFF,municipal_natal
+R_2220349,sttu_natal,311 - Nova Natal / Centro via Alecrim,,3,4C9BE8,FFFFFF,municipal_natal
+R_2220350,sttu_natal,308 - José Sarney / Natal Shopping via Rodoviária,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2220351,sttu_natal,312 - Nova Natal / Midway Mall via Av. Nevaldo Rocha,,3,4C9BE8,FFFFFF,municipal_natal
+R_2220352,sttu_natal,303 - Parque dos Coqueiros / Centro via Alecrim,,3,4C9BE8,FFFFFF,municipal_natal
+R_2220353,sttu_natal,302 - Parque das Dunas / Centro via Alecrim,,3,4C9BE8,FFFFFF,municipal_natal
+R_2220354,sttu_natal,310 - Redinha / Shopping via Rodoviária / UFRN,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2220356,sttu_natal,309 - Redinha / Centro via Alecrim,,3,4C9BE8,FFFFFF,municipal_natal
+R_2220357,sttu_natal,604 - Felipe Camarão / Centro via Cidade da Esperança,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2220358,sttu_natal,304 - Parque dos Coqueiros / Shopping via UFRN,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_23990030,sttu_natal,120 - Extremoz / Partage Norte Shopping via Moura,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_23990031,sttu_natal,121 - Extremoz / Petrópolis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_23990032,sttu_natal,122 - Extremoz / Mirassol,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_23990034,sttu_natal,132 - Jardim Petrópolis / Petrópolis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_23990035,sttu_natal,133 - Jardim Petrópolis / Mirassol,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_23990036,sttu_natal,135 - Ceará-Mirim / Natal via Rodoviária Nova,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_23990039,sttu_natal,160 - Santa Rita / Petrópolis via Ponte de Igapó,,3,4C9BE8,FFFFFF,municipal_natal
+R_23990040,sttu_natal,173 - Regomoleiro / Petrópolis,,3,4C9BE8,FFFFFF,municipal_natal
+R_23990041,sttu_natal,175 - Golandim / Petrópolis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_23990042,sttu_natal,176 - Golandim / Mirassol,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_243582,sttu_natal,SUL - Natal / Nísia Floresta via Parnamirim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_247793184,sttu_natal,581 - Circular Vila Verde / Santa Catarina via Av. Pompéia,,3,4C9BE8,FFFFFF,municipal_natal
+R_2491075,sttu_natal,223 - Sítio Santa Cruz / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2491079,sttu_natal,137 - Coqueiros / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2491082,sttu_natal,5 - Jockey Clube / Nova Parnamirim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2491084,sttu_natal,131 - Canto de Moça / Natal via Serrinha,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2491086,sttu_natal,3 - Jiqui / Centro,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2491091,sttu_natal,1 - Terras de Engenho / Emaús via Centro / Nova Esperança,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2491093,sttu_natal,4 - Bosque Brasil / Nova Parnamirim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2491094,sttu_natal,138 - Maxaranguape / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_249271864,sttu_natal,SP - São José do Mipibu / Parnamirim via Bosque das Colinas,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_263500607,sttu_natal,2 - Parque Industrial / IFRN via Centro,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_271997215,sttu_natal,587 - Circular Guarapes / Village do Prata via Planalto,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_271997216,sttu_natal,589 - Circular Felipe Camarão / Nova Cidade via Jardim América,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_275947172,sttu_natal,024 - Pirangi Praia / Natal via Praça Cívica,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_275947175,sttu_natal,028 - Pirangi Praia / Parnamirim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_275947176,sttu_natal,035 - Alcaçuz / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_275947177,sttu_natal,036 - Hortigranjeira / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_275947179,sttu_natal,408 - São José de Mipibu / Natal via Mirassol,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_275947180,sttu_natal,409 - São José de Mipibu / Nísia Floresta,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_275947182,sttu_natal,417 - São José de Mipibu / Georgino Avelino,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_275947184,sttu_natal,442 - Nísia Floresta / Natal via Petrópolis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_275947185,sttu_natal,443 - São José de Mipibu / Barreta via Campo de Santana,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_275947186,sttu_natal,444 - São José de Mipibu / Natal via Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_275947187,sttu_natal,825 - Tabatinga / Natal via Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_280048676,sttu_natal,L-37 - Rocas / Cidade Satélite via Praça,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_280384727,sttu_natal,161 - Portal do Sol / Petrópolis via Ponte Newton Navarro,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_2936674,sttu_natal,222 - Traíras / Natal via Bom Jesus,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_295394,sttu_natal,588 - Circular UFRN - Direto,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_3080395,sttu_natal,TIMBÓ/SÃO JOSÉ VIA CONJUNTOS - Timbó/São José via Conjuntos,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_3080396,sttu_natal,ALCAÇUZ/SÃO JOSÉ VIA TABATINGA - Alcaçuz/São José via Tabatinga,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_3080398,sttu_natal,CARNAÚBA/SÃO JOSÉ VIA ALTO MONTE HERMÍNIO - Carnaúba/São José via Alto Monte Hermínio,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085725,sttu_natal,N-02 - Gramoré / Bosque dos Namorados via Midway Mall,,3,4C9BE8,FFFFFF,municipal_natal
+R_32085726,sttu_natal,N-04 - Amarante / Mirassol,,3,4C9BE8,FFFFFF,municipal_natal
+R_32085727,sttu_natal,N-08 - Redinha / Mirassol via Rodoviária,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085728,sttu_natal,N-15 - Pajuçara / Petrópolis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085729,sttu_natal,N-25 - Redinha / Bairro Nordeste via Alecrim,,3,4C9BE8,FFFFFF,municipal_natal
+R_32085730,sttu_natal,N-29 - Nova Natal / Nova Descoberta via Mirassol,,3,4C9BE8,FFFFFF,municipal_natal
+R_32085731,sttu_natal,N-43 - Nova Natal / Midway Mall via Alecrim,,3,4C9BE8,FFFFFF,municipal_natal
+R_32085732,sttu_natal,N-60 - Pajuçara / Mirassol,,3,4C9BE8,FFFFFF,municipal_natal
+R_32085733,sttu_natal,N-64 - Nova Natal / Petrópolis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085734,sttu_natal,N-70 - Parque dos Coqueiros / Petrópolis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085735,sttu_natal,N-72 - Vale Dourado / Mirassol,,3,4C9BE8,FFFFFF,municipal_natal
+R_32085736,sttu_natal,N-75 - Parque das Dunas / Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085737,sttu_natal,N-77 - Parque dos Coqueiros / Mirassol,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085738,sttu_natal,N-79 - Parque das Dunas / Mirassol,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085739,sttu_natal,N-84 - Soledade I / Petrópolis via Ponte Newton Navarro,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085747,sttu_natal,N-07 - Alvorada IV / Mirassol,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085748,sttu_natal,N-26 - Soledade I / Ponta Negra via Santa Catarina,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085749,sttu_natal,N-27 - Alvorada IV / Ribeira via Av. Deodoro da Fonseca,,3,4C9BE8,FFFFFF,municipal_natal
+R_32085750,sttu_natal,N-29 - Nova Natal / Nova Descoberta via Mirassol,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085751,sttu_natal,N-35 - Soledade I / Candelária via Ponte Newton Navarro,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085753,sttu_natal,N-73 - Santarém / Ponta Negra via Av. Nevaldo Rocha,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085760,sttu_natal,O-24 - Planalto / Ribeira via Av. Prudente de Morais,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085761,sttu_natal,O-38 - Planalto / Praia do Meio via Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085762,sttu_natal,O-39 - Cidade Nova / Ribeira via Tirol,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085774,sttu_natal,O-21 - Felipe Camarão / Areia Preta via Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085775,sttu_natal,O-30 - Felipe Camarão / Mirassol via Candelária,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085777,sttu_natal,O-59 - Guarapes / Praia do Meio via Bom Pastor,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085778,sttu_natal,O-63 - Felipe Camarão / Mirassol via Av. Nevaldo Rocha,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085779,sttu_natal,O-76 - Felipe Camarão / Parque das Dunas,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085780,sttu_natal,O-83 - Felipe Camarão / Ponta Negra via Cidade Satélite,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085784,sttu_natal,L-52 - Rocas / Pirangi via Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085785,sttu_natal,S-50 - Serrambi / Santa Catarina via Av. Nevaldo Rocha,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085789,sttu_natal,O-33 - Planalto / Praia do Meio via BR-101,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085790,sttu_natal,O-40 - Planalto / Mãe Luíza via Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085791,sttu_natal,O-33A - Planalto / Ribeira via Av. Hermes da Fonseca,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_32085792,sttu_natal,O-33B - Encanto Verde / Midway Mall via Cidade Satélite,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_3297118,sttu_natal,OPCIONAL R1 - São Gonçalo do Amarante / Natal Shopping,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_343526396,sttu_natal,584 - Mirassol / Pirangi via BR-101,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_343954547,sttu_natal,L-56 - Rocas / Ponta Negra via Via Costeira (opcional),,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_344933742,sttu_natal,597 - Nova Natal / Partage Shopping via Santa Catarina,,3,4C9BE8,FFFFFF,municipal_natal
+R_414573,sttu_natal,593 - Circular Residencial Redinha / Panatis via Partage Norte Shopping,,3,4C9BE8,FFFFFF,municipal_natal
+R_419615,sttu_natal,NORTE - Natal / Ceará-Mirim via Extremoz,,3,4C9BE8,FFFFFF,municipal_natal
+R_43298936,sttu_natal,N-78 - Santarém / Nova Descoberta via Av. Hermes da Fonseca,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5079143,sttu_natal,1.2.3 - Natal / Pipa via Goianinha / Tibau do Sul,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5079144,sttu_natal,1.2.4 - Arez / Natal via Senador Georgino Avelino,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5079145,sttu_natal,1.4.5 - Campestre / Natal via Brejinho,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5079146,sttu_natal,1.4.7 - Jundiá / Natal via Goianinha,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5079147,sttu_natal,1.4.8 - Brejinho / Natal via Monte Alegre,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5079148,sttu_natal,1.4.11 - Pedro Velho / Natal via Canguaretama,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5079149,sttu_natal,1.4.13 - Santo Antônio / Natal via Várzea / Espírito Santo / Goianinha,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5079150,sttu_natal,1.4.14 - Várzea / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5079151,sttu_natal,1.4.7.1 - Santo Antônio / Natal via Várzea / Espírito Santo / Goianinha,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5376179,sttu_natal,1.4.1 - Passa e Fica / Natal via Lagoa d’Anta / Santo Antônio / Brejinho,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5376180,sttu_natal,1.4.2 - Campestre / Natal via Bom Jesus / Serra Caiada / Tangará,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_57940180,sttu_natal,N-05 - Vale Dourado / Petrópolis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_57940224,sttu_natal,O-22 - Felipe Camarão / Petrópolis via Bom Pastor,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_5896615,sttu_natal,OPCIONAL F1 - Parnamirim / Natal via Rodoviária Nova / Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_59469087,sttu_natal,O-41A - Leningrado / Ribeira via Av. Prudente de Morais,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_59469099,sttu_natal,O-41A - Leningrado / Ribeira via Av. Prudente de Morais,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_6083111,sttu_natal,OPCIONAL C1 - Parnamirim / Natal via Quarto Centenário,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_61419764,sttu_natal,201 - Padre João Maria / Igapó,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_61419765,sttu_natal,208 - Aeroporto / Igapó,,3,4C9BE8,FFFFFF,municipal_natal
+R_61419767,sttu_natal,204 - Guanduba / Igapó,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_61419768,sttu_natal,209 - Serrinha / Igapó,,3,4C9BE8,FFFFFF,municipal_natal
+R_61419769,sttu_natal,203 - Pajuçara / Igapó,,3,4C9BE8,FFFFFF,municipal_natal
+R_61419771,sttu_natal,205 - Cidade das Rosas / Igapó,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_61419772,sttu_natal,207 - Igapó / Ruy Pereira / Prefeitura,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_61419777,sttu_natal,211 - Poço de Pedra / Igapó via São Gonçalo,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_705015,sttu_natal,1.2.2 - Baía Formosa / Natal via Canguaretama,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_706171,sttu_natal,G - Macaíba / Natal via BR-226,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_706172,sttu_natal,H - Macaíba / Nova Descoberta via Igreja Nova,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_706173,sttu_natal,I - Macaíba / Partage Norte Shopping via São Gonçalo,,3,4C9BE8,FFFFFF,municipal_natal
+R_706174,sttu_natal,J - Parnamirim / Passagem de Areia / Natal Via Rodoviária Nova,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_706178,sttu_natal,N - Coophab / Midway Mall via Ayrton Senna,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_706179,sttu_natal,P - Parnamirim / Natal via Ponta Negra,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_706183,sttu_natal,U - Poço de Pedra / Partage Norte Shopping via São Gonçalo,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_706184,sttu_natal,V - Parnamirim / Natal Shopping via Bosque das Colinas,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_706188,sttu_natal,MV - Circular UPA / Vilar,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_72360214,sttu_natal,D - Parque Industrial / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_72360215,sttu_natal,E - Emaús / Natal via Midway Mall,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_727163,sttu_natal,OPCIONAL 1.E1.60 - Barra do Rio / Natal via Pitangui,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_727165,sttu_natal,OPCIONAL 1.E1.64 - Pitangui / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_727166,sttu_natal,OPCIONAL 1.E1.65 - Extremoz / Mirassol via Rodoviária,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_727169,sttu_natal,OPCIONAL CEARÁ-MIRIM - Ceará-Mirim / Natal via Centro,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_740677,sttu_natal,OPCIONAL 1.E2.50 - Barreta / São José de Mipibu,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_740679,sttu_natal,OPCIONAL SÃO JOSÉ/NATAL - São José de Mipibu / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_745147,sttu_natal,OPCIONAL M - Macaíba / Natal via BR-101,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_745148,sttu_natal,OPCIONAL 1.E2.1 - Monte Alegre / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_745149,sttu_natal,OPCIONAL 1.E2.6 - Tabatinga / Natal via Centro,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_745150,sttu_natal,OPCIONAL 1.E2.11 - Vera Cruz / Natal via Arenã / Cobé,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_745151,sttu_natal,OPCIONAL 1.E2.37 - Tabatinga / Natal via Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_745152,sttu_natal,OPCIONAL 1.E2.29.1 - Pirangi Praia / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_75184407,sttu_natal,O-599 - Guarapes / Mirassol via Rodoviária,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_76652660,sttu_natal,BARRETA / SÃO JOSÉ VIA CAMPO DE SANTANA - Barreta / São José via Campo de Santana,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_76652826,sttu_natal,OPCIONAL S1 - São Gonçalo do Amarante / Natal via Centro,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_774471,sttu_natal,A - Parnamirim / Natal via Petrópolis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_774472,sttu_natal,B - Parnamirim / Natal via Alecrim,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_774474,sttu_natal,OPCIONAL PN - Parnamirim / Ponta Negra,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_783566,sttu_natal,M - Macaíba / Natal via BR-101,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_783567,sttu_natal,CV - Parnamirim / Natal Shopping via Vale do Sol,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_783577,sttu_natal,OPCIONAL 1.E2.5 - Nísia Floresta / Natal via São José de Mipibu,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_785824,sttu_natal,C - Parnamirim / Natal Shopping via Santa Tereza,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_785826,sttu_natal,L - Parnamirim / Natal Shopping via Cajupiranga / Liberdade,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_785827,sttu_natal,R - São Gonçalo / Midway Mall / Natal Shopping,,3,4C9BE8,FFFFFF,municipal_natal
+R_785828,sttu_natal,S - São Gonçalo / Natal via Petrópolis,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_79024222,sttu_natal,OPCIONAL G1 - Macaíba / Natal via BR-226,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_8182516,sttu_natal,1.4.4 - Boa Saúde / Natal via Lagoa Salgada / Monte Alegre,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_8182517,sttu_natal,1.2.1 - Barra do Cunhaú / Natal,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_8182518,sttu_natal,1.4.3 - Santo Antônio / Natal via Brejinho,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_8182519,sttu_natal,1.4.9.1 - Lagoa Salgada / Natal via Vera Cruz / Jundiaí,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_8182520,sttu_natal,1.3.4 - Boa Saúde / Natal via Serra Caiada,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_8182521,sttu_natal,1.3.1 - São Tomé / Natal via São Paulo / Elói de Souza / Bom Jesus,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_85281273,sttu_natal,"738/739 - Nova Parnamirim / Ribeira via Av. Maria Lacerda - ida Alecrim, volta Praça",,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_85281274,sttu_natal,"740/741 - Nova Parnamirim / Ribeira via Av. Maria Lacerda - ida Praça, volta Alecrim",,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
+R_90968851,sttu_natal,125 - Extremoz / Petrópolis via Ponte Newton Navarro,,3,F4A460,FFFFFF,suburbana_nova_parnamirim_natal
